@@ -1,0 +1,18 @@
+# trata_dart_client_sdk.model.SparrVoiceOutput
+
+## Load the model package
+```dart
+import 'package:trata_dart_client_sdk/api.dart';
+```
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**languageAccent** | [**SparrLanguageAccentCombo**](SparrLanguageAccentCombo.md) |  | 
+**modelId** | **String** |  | 
+**playbackSpeed** | **String** |  | [optional] 
+**backgroundNoise** | **bool** |  | [optional] [default to false]
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

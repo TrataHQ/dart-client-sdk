@@ -1,0 +1,66 @@
+//
+// AUTO-GENERATED FILE, DO NOT MODIFY!
+//
+
+// ignore_for_file: unused_element
+import 'package:built_collection/built_collection.dart';
+import 'package:built_value/built_value.dart';
+import 'package:built_value/serializer.dart';
+
+part 'intelligence_provider_config.g.dart';
+
+class IntelligenceProviderConfig extends EnumClass {
+
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"gpt-4o-2024-08-06\",\"ModelProvider\":\"openai\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGpt4o20240806DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGpt4o20240806DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"gpt-4o-realtime-preview\",\"ModelProvider\":\"openai-realtime\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGpt4oRealtimePreviewDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiRealtimeDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGpt4oRealtimePreviewDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiRealtimeDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"llama-3.1-70b-versatile\",\"ModelProvider\":\"groq\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteLlama3Period170bVersatileDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGroqDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteLlama3Period170bVersatileDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGroqDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"claude-3-haiku-20240307\",\"ModelProvider\":\"anthropic\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteClaude3Haiku20240307DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteAnthropicDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteClaude3Haiku20240307DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteAnthropicDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"gemini-1.5-flash-001\",\"ModelProvider\":\"google\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGemini1Period5Flash001DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGoogleDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGemini1Period5Flash001DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGoogleDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"mistralai/Mixtral-8x7B-Instruct-v0.1\",\"ModelProvider\":\"together-ai\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistralaiSlashMixtral8x7BInstructV0Period1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteTogetherAiDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistralaiSlashMixtral8x7BInstructV0Period1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteTogetherAiDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo\",\"ModelProvider\":\"together-ai\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaLlamaSlashMetaLlama3Period170BInstructTurboDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteTogetherAiDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaLlamaSlashMetaLlama3Period170BInstructTurboDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteTogetherAiDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"google/gemma-7b\",\"ModelProvider\":\"huggingface\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGoogleSlashGemma7bDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteGoogleSlashGemma7bDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"meta-llama/Meta-Llama-3.1-8B-Instruct\",\"ModelProvider\":\"huggingface\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaLlamaSlashMetaLlama3Period18BInstructDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaLlamaSlashMetaLlama3Period18BInstructDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"mistralai/Mistral-7B-Instruct-v0.3\",\"ModelProvider\":\"huggingface\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistralaiSlashMistral7BInstructV0Period3DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistralaiSlashMistral7BInstructV0Period3DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"meta.llama3-8b-instruct-v1:0\",\"ModelProvider\":\"bedrock\"}')
+  static const IntelligenceProviderConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaPeriodLlama38bInstructV1Colon0DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteBedrockDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMetaPeriodLlama38bInstructV1Colon0DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteBedrockDoubleQuoteRightCurlyBracket;
+  /// Enum class representing intelligence provider
+  @BuiltValueEnumConst(wireName: r'unknown_default_open_api', fallback: true)
+  static const IntelligenceProviderConfig unknownDefaultOpenApi = _$unknownDefaultOpenApi;
+
+  static Serializer<IntelligenceProviderConfig> get serializer => _$intelligenceProviderConfigSerializer;
+
+  const IntelligenceProviderConfig._(String name): super(name);
+
+  static BuiltSet<IntelligenceProviderConfig> get values => _$values;
+  static IntelligenceProviderConfig valueOf(String name) => _$valueOf(name);
+}
+
+/// Optionally, enum_class can generate a mixin to go with your enum for use
+/// with Angular. It exposes your enum constants as getters. So, if you mix it
+/// in to your Dart component class, the values become available to the
+/// corresponding Angular template.
+///
+/// Trigger mixin generation by writing a line like this one next to your enum.
+abstract class IntelligenceProviderConfigMixin = Object with _$IntelligenceProviderConfigMixin;
+

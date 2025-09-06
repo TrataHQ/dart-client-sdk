@@ -1,0 +1,180 @@
+//
+// AUTO-GENERATED FILE, DO NOT MODIFY!
+//
+
+// ignore_for_file: unused_element
+import 'package:built_value/built_value.dart';
+import 'package:built_value/serializer.dart';
+
+part 'feedback_comment_input.g.dart';
+
+/// The comment on the feedback
+///
+/// Properties:
+/// * [userId] - The ID of the user who made the comment
+/// * [userName] 
+/// * [comment] - The comment from the user
+/// * [userProfilePictureUrl] 
+/// * [order] - The order of the comment in the thread
+@BuiltValue()
+abstract class FeedbackCommentInput implements Built<FeedbackCommentInput, FeedbackCommentInputBuilder> {
+  /// The ID of the user who made the comment
+  @BuiltValueField(wireName: r'userId')
+  String get userId;
+
+  @BuiltValueField(wireName: r'userName')
+  String? get userName;
+
+  /// The comment from the user
+  @BuiltValueField(wireName: r'comment')
+  String get comment;
+
+  @BuiltValueField(wireName: r'userProfilePictureUrl')
+  String? get userProfilePictureUrl;
+
+  /// The order of the comment in the thread
+  @BuiltValueField(wireName: r'order')
+  int? get order;
+
+  FeedbackCommentInput._();
+
+  factory FeedbackCommentInput([void updates(FeedbackCommentInputBuilder b)]) = _$FeedbackCommentInput;
+
+  @BuiltValueHook(initializeBuilder: true)
+  static void _defaults(FeedbackCommentInputBuilder b) => b
+      ..order = 0;
+
+  @BuiltValueSerializer(custom: true)
+  static Serializer<FeedbackCommentInput> get serializer => _$FeedbackCommentInputSerializer();
+}
+
+class _$FeedbackCommentInputSerializer implements PrimitiveSerializer<FeedbackCommentInput> {
+  @override
+  final Iterable<Type> types = const [FeedbackCommentInput, _$FeedbackCommentInput];
+
+  @override
+  final String wireName = r'FeedbackCommentInput';
+
+  Iterable<Object?> _serializeProperties(
+    Serializers serializers,
+    FeedbackCommentInput object, {
+    FullType specifiedType = FullType.unspecified,
+  }) sync* {
+    yield r'userId';
+    yield serializers.serialize(
+      object.userId,
+      specifiedType: const FullType(String),
+    );
+    yield r'userName';
+    yield object.userName == null ? null : serializers.serialize(
+      object.userName,
+      specifiedType: const FullType.nullable(String),
+    );
+    yield r'comment';
+    yield serializers.serialize(
+      object.comment,
+      specifiedType: const FullType(String),
+    );
+    if (object.userProfilePictureUrl != null) {
+      yield r'userProfilePictureUrl';
+      yield serializers.serialize(
+        object.userProfilePictureUrl,
+        specifiedType: const FullType.nullable(String),
+      );
+    }
+    if (object.order != null) {
+      yield r'order';
+      yield serializers.serialize(
+        object.order,
+        specifiedType: const FullType(int),
+      );
+    }
+  }
+
+  @override
+  Object serialize(
+    Serializers serializers,
+    FeedbackCommentInput object, {
+    FullType specifiedType = FullType.unspecified,
+  }) {
+    return _serializeProperties(serializers, object, specifiedType: specifiedType).toList();
+  }
+
+  void _deserializeProperties(
+    Serializers serializers,
+    Object serialized, {
+    FullType specifiedType = FullType.unspecified,
+    required List<Object?> serializedList,
+    required FeedbackCommentInputBuilder result,
+    required List<Object?> unhandled,
+  }) {
+    for (var i = 0; i < serializedList.length; i += 2) {
+      final key = serializedList[i] as String;
+      final value = serializedList[i + 1];
+      switch (key) {
+        case r'userId':
+          final valueDes = serializers.deserialize(
+            value,
+            specifiedType: const FullType(String),
+          ) as String;
+          result.userId = valueDes;
+          break;
+        case r'userName':
+          final valueDes = serializers.deserialize(
+            value,
+            specifiedType: const FullType.nullable(String),
+          ) as String?;
+          if (valueDes == null) continue;
+          result.userName = valueDes;
+          break;
+        case r'comment':
+          final valueDes = serializers.deserialize(
+            value,
+            specifiedType: const FullType(String),
+          ) as String;
+          result.comment = valueDes;
+          break;
+        case r'userProfilePictureUrl':
+          final valueDes = serializers.deserialize(
+            value,
+            specifiedType: const FullType.nullable(String),
+          ) as String?;
+          if (valueDes == null) continue;
+          result.userProfilePictureUrl = valueDes;
+          break;
+        case r'order':
+          final valueDes = serializers.deserialize(
+            value,
+            specifiedType: const FullType(int),
+          ) as int;
+          result.order = valueDes;
+          break;
+        default:
+          unhandled.add(key);
+          unhandled.add(value);
+          break;
+      }
+    }
+  }
+
+  @override
+  FeedbackCommentInput deserialize(
+    Serializers serializers,
+    Object serialized, {
+    FullType specifiedType = FullType.unspecified,
+  }) {
+    final result = FeedbackCommentInputBuilder();
+    final serializedList = (serialized as Iterable<Object?>).toList();
+    final unhandled = <Object?>[];
+    _deserializeProperties(
+      serializers,
+      serialized,
+      specifiedType: specifiedType,
+      serializedList: serializedList,
+      unhandled: unhandled,
+      result: result,
+    );
+    return result.build();
+  }
+}
+

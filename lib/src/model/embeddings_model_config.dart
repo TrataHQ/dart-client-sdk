@@ -1,0 +1,42 @@
+//
+// AUTO-GENERATED FILE, DO NOT MODIFY!
+//
+
+// ignore_for_file: unused_element
+import 'package:built_collection/built_collection.dart';
+import 'package:built_value/built_value.dart';
+import 'package:built_value/serializer.dart';
+
+part 'embeddings_model_config.g.dart';
+
+class EmbeddingsModelConfig extends EnumClass {
+
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{\"dimension_length\":1536,\"max_input_token\":8192},\"ModelName\":\"text-embeddings-openai\",\"ModelProvider\":\"openai\"}')
+  static const EmbeddingsModelConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon1536CommaDoubleQuoteMaxInputTokenDoubleQuoteColon8192RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTextEmbeddingsOpenaiDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon1536CommaDoubleQuoteMaxInputTokenDoubleQuoteColon8192RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTextEmbeddingsOpenaiDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenaiDoubleQuoteRightCurlyBracket;
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{},\"ModelName\":\"text-embeddings-gemini\",\"ModelProvider\":\"google\"}')
+  static const EmbeddingsModelConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTextEmbeddingsGeminiDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGoogleDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTextEmbeddingsGeminiDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteGoogleDoubleQuoteRightCurlyBracket;
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{\"dimension_length\":768,\"max_input_token\":8192,\"model_kwargs\":{\"device\":\"cpu\",\"trust_remote_code\":true}},\"ModelName\":\"nomic-ai/nomic-embed-text-v1\",\"ModelProvider\":\"huggingface\"}')
+  static const EmbeddingsModelConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon768CommaDoubleQuoteMaxInputTokenDoubleQuoteColon8192CommaDoubleQuoteModelKwargsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDeviceDoubleQuoteColonDoubleQuoteCpuDoubleQuoteCommaDoubleQuoteTrustRemoteCodeDoubleQuoteColonTrueRightCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteNomicAiSlashNomicEmbedTextV1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon768CommaDoubleQuoteMaxInputTokenDoubleQuoteColon8192CommaDoubleQuoteModelKwargsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDeviceDoubleQuoteColonDoubleQuoteCpuDoubleQuoteCommaDoubleQuoteTrustRemoteCodeDoubleQuoteColonTrueRightCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteNomicAiSlashNomicEmbedTextV1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{\"dimension_length\":1024,\"max_input_token\":512},\"ModelName\":\"intfloat/e5-large\",\"ModelProvider\":\"huggingface\"}')
+  static const EmbeddingsModelConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon1024CommaDoubleQuoteMaxInputTokenDoubleQuoteColon512RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteIntfloatSlashE5LargeDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon1024CommaDoubleQuoteMaxInputTokenDoubleQuoteColon512RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteIntfloatSlashE5LargeDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  @BuiltValueEnumConst(wireName: r'{\"CustomProps\":{\"dimension_length\":384,\"max_input_token\":256},\"ModelName\":\"sentence-transformers/all-MiniLM-L6-v2\",\"ModelProvider\":\"huggingface\"}')
+  static const EmbeddingsModelConfig leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon384CommaDoubleQuoteMaxInputTokenDoubleQuoteColon256RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSentenceTransformersSlashAllMiniLML6V2DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket = _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteDimensionLengthDoubleQuoteColon384CommaDoubleQuoteMaxInputTokenDoubleQuoteColon256RightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSentenceTransformersSlashAllMiniLML6V2DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteHuggingfaceDoubleQuoteRightCurlyBracket;
+  @BuiltValueEnumConst(wireName: r'unknown_default_open_api', fallback: true)
+  static const EmbeddingsModelConfig unknownDefaultOpenApi = _$unknownDefaultOpenApi;
+
+  static Serializer<EmbeddingsModelConfig> get serializer => _$embeddingsModelConfigSerializer;
+
+  const EmbeddingsModelConfig._(String name): super(name);
+
+  static BuiltSet<EmbeddingsModelConfig> get values => _$values;
+  static EmbeddingsModelConfig valueOf(String name) => _$valueOf(name);
+}
+
+/// Optionally, enum_class can generate a mixin to go with your enum for use
+/// with Angular. It exposes your enum constants as getters. So, if you mix it
+/// in to your Dart component class, the values become available to the
+/// corresponding Angular template.
+///
+/// Trigger mixin generation by writing a line like this one next to your enum.
+abstract class EmbeddingsModelConfigMixin = Object with _$EmbeddingsModelConfigMixin;
+

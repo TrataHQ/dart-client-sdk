@@ -1,0 +1,46 @@
+import 'package:test/test.dart';
+import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
+
+// tests for UserModuleAttemptCore
+void main() {
+  final UserModuleAttemptCore? instance = /* UserModuleAttemptCore(...) */ null;
+  // TODO add properties to the entity
+
+  group(UserModuleAttemptCore, () {
+    // The ID of the user who is taking the module
+    // String userId
+    test('to test the property `userId`', () async {
+      // TODO
+    });
+
+    // The ID of the course
+    // String courseId
+    test('to test the property `courseId`', () async {
+      // TODO
+    });
+
+    // The ID of the module
+    // String moduleId
+    test('to test the property `moduleId`', () async {
+      // TODO
+    });
+
+    // ModuleAttemptStatus attemptStatus
+    test('to test the property `attemptStatus`', () async {
+      // TODO
+    });
+
+    // The score of the module out of 100
+    // int attemptScore
+    test('to test the property `attemptScore`', () async {
+      // TODO
+    });
+
+    // The ID of the feedback
+    // String feedbackId
+    test('to test the property `feedbackId`', () async {
+      // TODO
+    });
+
+  });
+}

@@ -1,0 +1,16 @@
+import 'package:test/test.dart';
+import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
+
+// tests for HTTPValidationError
+void main() {
+  final HTTPValidationError? instance = /* HTTPValidationError(...) */ null;
+  // TODO add properties to the entity
+
+  group(HTTPValidationError, () {
+    // List<ValidationError> detail
+    test('to test the property `detail`', () async {
+      // TODO
+    });
+
+  });
+}
