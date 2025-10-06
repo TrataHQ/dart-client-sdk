@@ -1,0 +1,32 @@
+# Ignore all auto-generated files
+.openapi-generator-ignore
+.openapi-generator/
+.gitignore
+analysis_options.yaml
+git_push.sh
+lib/
+test/
+doc/
+
+# Except for the following files
+!lib/src/api/
+!lib/src/model/
+!lib/src/auth/
+!lib/src/serializers.dart
+!lib/src/api_client.dart
+!lib/src/dio_interceptor.dart
+!lib/src/api.dart
+!lib/trata_dart_client_sdk.dart
+!test/
+!doc/
+!analysis_options.yaml
+!.gitignore
+!.openapi-generator-ignore
+.openapi-generator/VERSION
+.openapi-generator/FILES
+
+# Explicitly include files needed for publishing
+!pubspec.yaml
+!LICENSE
+!README.md
+!CHANGELOG.md

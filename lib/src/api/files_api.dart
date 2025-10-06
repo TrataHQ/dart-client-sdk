@@ -109,7 +109,6 @@ class FilesApi {
   ///
   /// Parameters:
   /// * [files] 
-  /// * [validator] - Validator type to use for file validation
   /// * [cancelToken] - A [CancelToken] that can be used to cancel the operation
   /// * [headers] - Can be used to add additional headers to the request
   /// * [extras] - Can be used to add flags to the request
@@ -121,7 +120,6 @@ class FilesApi {
   /// Throws [DioException] if API call or serialization fails
   Future<Response<BuiltList<Files>>> uploadAudioFileV1({ 
     required BuiltList<MultipartFile> files,
-    String? validator,
     CancelToken? cancelToken,
     Map<String, dynamic>? headers,
     Map<String, dynamic>? extra,
@@ -149,10 +147,6 @@ class FilesApi {
       validateStatus: validateStatus,
     );
 
-    final _queryParameters = <String, dynamic>{
-      r'validator': encodeQueryParameter(_serializers, validator, const FullType(String)),
-    };
-
     dynamic _bodyData;
 
     try {
@@ -165,7 +159,6 @@ class FilesApi {
          requestOptions: _options.compose(
           _dio.options,
           _path,
-          queryParameters: _queryParameters,
         ),
         type: DioExceptionType.unknown,
         error: error,
@@ -177,7 +170,6 @@ class FilesApi {
       _path,
       data: _bodyData,
       options: _options,
-      queryParameters: _queryParameters,
       cancelToken: cancelToken,
       onSendProgress: onSendProgress,
       onReceiveProgress: onReceiveProgress,

@@ -58,7 +58,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **uploadAudioFileV1**
-> BuiltList<Files> uploadAudioFileV1(files, validator)
+> BuiltList<Files> uploadAudioFileV1(files)
 
 Upload Audio Files
 
@@ -70,10 +70,9 @@ import 'package:trata_dart_client_sdk/api.dart';
 
 final api = TrataDartClientSdk().getFilesApi();
 final BuiltList<MultipartFile> files = /path/to/file.txt; // BuiltList<MultipartFile> | 
-final String validator = validator_example; // String | Validator type to use for file validation
 
 try {
-    final response = api.uploadAudioFileV1(files, validator);
+    final response = api.uploadAudioFileV1(files);
     print(response);
 } catch on DioException (e) {
     print('Exception when calling FilesApi->uploadAudioFileV1: $e\n');
@@ -85,7 +84,6 @@ try {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **files** | [**BuiltList&lt;MultipartFile&gt;**](MultipartFile.md)|  | 
- **validator** | **String**| Validator type to use for file validation | [optional] 
 
 ### Return type
 
