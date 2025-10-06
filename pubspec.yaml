@@ -1,5 +1,5 @@
 name: trata_dart_client_sdk
-version: 1.0.2
+version: 1.0.3
 description: Trata API client SDK for Dart/Flutter
 homepage: https://trata.ai
 
@@ -7,7 +7,7 @@ environment:
   sdk: '>=2.15.0 <4.0.0'
 
 dependencies:
-  dio: '^5.2.0'
+  dio: '^5.7.0'
   one_of: '>=1.5.0 <2.0.0'
   one_of_serializer: '>=1.5.0 <2.0.0'
   built_value: '>=8.4.0 <9.0.0'

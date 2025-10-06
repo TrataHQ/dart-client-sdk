@@ -2167,8 +2167,8 @@ import 'package:trata_dart_client_sdk/api.dart';
 final api = TrataDartClientSdk().getSparrApi();
 final int skip = 56; // int | Skip for pagination
 final int limit = 56; // int | Limit for pagination
-final String fromDate = fromDate_example; // String | Start date for filtering feedbacks
-final String toDate = toDate_example; // String | End date for filtering feedbacks
+final DateTime fromDate = 2013-10-20T19:20:30+01:00; // DateTime | Start date for filtering feedbacks
+final DateTime toDate = 2013-10-20T19:20:30+01:00; // DateTime | End date for filtering feedbacks
 final String userFilter = userFilter_example; // String | User filter for filtering feedbacks. Comma separated list of user ids.
 final String statusFilter = statusFilter_example; // String | Status filter for filtering feedbacks. Comma separated list of statuses.
 final String scenarioFilter = scenarioFilter_example; // String | Scenario filter for filtering feedbacks. Comma separated list of scenario ids.
@@ -2187,8 +2187,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **skip** | **int**| Skip for pagination | [optional] [default to 0]
  **limit** | **int**| Limit for pagination | [optional] [default to 15]
- **fromDate** | **String**| Start date for filtering feedbacks | [optional] 
- **toDate** | **String**| End date for filtering feedbacks | [optional] 
+ **fromDate** | **DateTime**| Start date for filtering feedbacks | [optional] 
+ **toDate** | **DateTime**| End date for filtering feedbacks | [optional] 
  **userFilter** | **String**| User filter for filtering feedbacks. Comma separated list of user ids. | [optional] 
  **statusFilter** | **String**| Status filter for filtering feedbacks. Comma separated list of statuses. | [optional] 
  **scenarioFilter** | **String**| Scenario filter for filtering feedbacks. Comma separated list of scenario ids. | [optional] 

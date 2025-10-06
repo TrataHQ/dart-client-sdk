@@ -4356,8 +4356,8 @@ class SparrApi {
   Future<Response<BuiltList<Feedback>>> listFeedbacksV1({ 
     int? skip = 0,
     int? limit = 15,
-    String? fromDate,
-    String? toDate,
+    DateTime? fromDate,
+    DateTime? toDate,
     String? userFilter,
     String? statusFilter,
     String? scenarioFilter,
@@ -4390,8 +4390,8 @@ class SparrApi {
     final _queryParameters = <String, dynamic>{
       if (skip != null) r'skip': encodeQueryParameter(_serializers, skip, const FullType(int)),
       if (limit != null) r'limit': encodeQueryParameter(_serializers, limit, const FullType(int)),
-      r'from_date': encodeQueryParameter(_serializers, fromDate, const FullType(String)),
-      r'to_date': encodeQueryParameter(_serializers, toDate, const FullType(String)),
+      r'from_date': encodeQueryParameter(_serializers, fromDate, const FullType(DateTime)),
+      r'to_date': encodeQueryParameter(_serializers, toDate, const FullType(DateTime)),
       r'user_filter': encodeQueryParameter(_serializers, userFilter, const FullType(String)),
       r'status_filter': encodeQueryParameter(_serializers, statusFilter, const FullType(String)),
       r'scenario_filter': encodeQueryParameter(_serializers, scenarioFilter, const FullType(String)),
