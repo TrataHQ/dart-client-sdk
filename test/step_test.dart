@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Step
 void main() {
-  final Step? instance = /* Step(...) */ null;
-  // TODO add properties to the entity
+  final instance = StepBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Step, () {
     // The name of the step

@@ -29,7 +29,7 @@ void main() {
     //
     // List all conversations linked to a specific prospect
     //
-    //Future<List<ConversationOutput>> listConversationsOfProspectsV1(String prospectId) async
+    //Future<BuiltList<ConversationOutput>> listConversationsOfProspectsV1(String prospectId) async
     test('test listConversationsOfProspectsV1', () async {
       // TODO
     });

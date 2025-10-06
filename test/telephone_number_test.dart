@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TelephoneNumber
 void main() {
-  final TelephoneNumber? instance = /* TelephoneNumber(...) */ null;
-  // TODO add properties to the entity
+  final instance = TelephoneNumberBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TelephoneNumber, () {
     // String id
@@ -32,7 +32,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> internalProps
+    // BuiltMap<String, JsonObject> internalProps
     test('to test the property `internalProps`', () async {
       // TODO
     });

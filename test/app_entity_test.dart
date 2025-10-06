@@ -3,18 +3,18 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AppEntity
 void main() {
-  final AppEntity? instance = /* AppEntity(...) */ null;
-  // TODO add properties to the entity
+  final instance = AppEntityBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AppEntity, () {
     // Authentication configuration for the app
-    // List<AuthInner> auth
+    // BuiltList<AuthInner> auth
     test('to test the property `auth`', () async {
       // TODO
     });
 
     // Array of available actions with their configurations
-    // List<AppActionEntity> actions
+    // BuiltList<AppActionEntity> actions
     test('to test the property `actions`', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationInput
 void main() {
-  final ConversationInput? instance = /* ConversationInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationInput, () {
     // Source from where the conversation originated. This can be device id, phone number, etc.
@@ -35,7 +35,7 @@ void main() {
       // TODO
     });
 
-    // List<DialogLine> transcriptText
+    // BuiltList<DialogLine> transcriptText
     test('to test the property `transcriptText`', () async {
       // TODO
     });
@@ -60,7 +60,7 @@ void main() {
       // TODO
     });
 
-    // List<Comment> adminComments
+    // BuiltList<Comment> adminComments
     test('to test the property `adminComments`', () async {
       // TODO
     });

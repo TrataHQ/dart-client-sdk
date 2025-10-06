@@ -38,7 +38,7 @@ void main() {
     //
     // List All Prospects
     //
-    //Future<List<ProspectOutput>> listProspectsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<ProspectOutput>> listProspectsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listProspectsV1', () async {
       // TODO
     });

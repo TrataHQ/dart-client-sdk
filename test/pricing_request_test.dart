@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for PricingRequest
 void main() {
-  final PricingRequest? instance = /* PricingRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = PricingRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(PricingRequest, () {
     // Price name
@@ -30,7 +30,7 @@ void main() {
       // TODO
     });
 
-    // List<PriceItem> priceItems
+    // BuiltList<PriceItem> priceItems
     test('to test the property `priceItems`', () async {
       // TODO
     });

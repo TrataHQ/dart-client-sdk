@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Feedback
 void main() {
-  final Feedback? instance = /* Feedback(...) */ null;
-  // TODO add properties to the entity
+  final instance = FeedbackBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Feedback, () {
     // The ID of the user who made the call
@@ -56,7 +56,7 @@ void main() {
     });
 
     // The top insights from the conversation
-    // List<String> topInsights
+    // BuiltList<String> topInsights
     test('to test the property `topInsights`', () async {
       // TODO
     });
@@ -68,7 +68,7 @@ void main() {
     });
 
     // The transcript of the conversation
-    // List<SparrDialogLine> transcript
+    // BuiltList<SparrDialogLine> transcript
     test('to test the property `transcript`', () async {
       // TODO
     });
@@ -136,12 +136,12 @@ void main() {
       // TODO
     });
 
-    // List<SparrDialogLine> completeTranscript
+    // BuiltList<SparrDialogLine> completeTranscript
     test('to test the property `completeTranscript`', () async {
       // TODO
     });
 
-    // List<SparrDialogLineWithTimestamp> transcriptWithTimestamp
+    // BuiltList<SparrDialogLineWithTimestamp> transcriptWithTimestamp
     test('to test the property `transcriptWithTimestamp`', () async {
       // TODO
     });

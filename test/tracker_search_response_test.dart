@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TrackerSearchResponse
 void main() {
-  final TrackerSearchResponse? instance = /* TrackerSearchResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = TrackerSearchResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TrackerSearchResponse, () {
-    // List<Tracker> items
+    // BuiltList<Tracker> items
     test('to test the property `items`', () async {
       // TODO
     });

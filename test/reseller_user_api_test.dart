@@ -36,7 +36,7 @@ void main() {
     //
     // List of all open invites from the organization
     //
-    //Future<List<GuestOutput>> listResellerUserInvitesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<GuestOutput>> listResellerUserInvitesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listResellerUserInvitesV1', () async {
       // TODO
     });
@@ -45,7 +45,7 @@ void main() {
     //
     // Lists all users under the user's organization
     //
-    //Future<List<User>> listResellerUsersV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<User>> listResellerUsersV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listResellerUsersV1', () async {
       // TODO
     });

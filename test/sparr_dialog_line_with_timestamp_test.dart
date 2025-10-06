@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrDialogLineWithTimestamp
 void main() {
-  final SparrDialogLineWithTimestamp? instance = /* SparrDialogLineWithTimestamp(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrDialogLineWithTimestampBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrDialogLineWithTimestamp, () {
     // String speaker
@@ -32,7 +32,7 @@ void main() {
       // TODO
     });
 
-    // List<DialogWordWithTimestamp> words
+    // BuiltList<DialogWordWithTimestamp> words
     test('to test the property `words`', () async {
       // TODO
     });

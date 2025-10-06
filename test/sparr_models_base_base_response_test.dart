@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsBaseBaseResponse
 void main() {
-  final SparrModelsBaseBaseResponse? instance = /* SparrModelsBaseBaseResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsBaseBaseResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsBaseBaseResponse, () {
     // The message of the response

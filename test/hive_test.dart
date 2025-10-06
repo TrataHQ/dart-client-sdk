@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Hive
 void main() {
-  final Hive? instance = /* Hive(...) */ null;
-  // TODO add properties to the entity
+  final instance = HiveBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Hive, () {
     // HiveContentOutput content

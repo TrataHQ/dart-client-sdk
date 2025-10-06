@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ProductOutput
 void main() {
-  final ProductOutput? instance = /* ProductOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ProductOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ProductOutput, () {
     // String status
@@ -55,7 +55,7 @@ void main() {
       // TODO
     });
 
-    // List<String> features
+    // BuiltList<String> features
     test('to test the property `features`', () async {
       // TODO
     });
@@ -66,12 +66,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> props
+    // BuiltMap<String, JsonObject> props
     test('to test the property `props`', () async {
       // TODO
     });
 
-    // Set<String> tags
+    // BuiltSet<String> tags
     test('to test the property `tags`', () async {
       // TODO
     });

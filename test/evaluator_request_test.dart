@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for EvaluatorRequest
 void main() {
-  final EvaluatorRequest? instance = /* EvaluatorRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = EvaluatorRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(EvaluatorRequest, () {
     // The name of the evaluator

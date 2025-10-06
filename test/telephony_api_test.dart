@@ -9,7 +9,7 @@ void main() {
   group(TelephonyApi, () {
     // Get Agent Phones
     //
-    //Future<List<TelephoneNumber>> getAgentPhonesV1(String agentId) async
+    //Future<BuiltList<TelephoneNumber>> getAgentPhonesV1(String agentId) async
     test('test getAgentPhonesV1', () async {
       // TODO
     });
@@ -23,21 +23,21 @@ void main() {
 
     // List Available Phones
     //
-    //Future<List<AvailablePhoneNumber>> listAvailablePhonesV1(String countryCode) async
+    //Future<BuiltList<AvailablePhoneNumber>> listAvailablePhonesV1(String countryCode) async
     test('test listAvailablePhonesV1', () async {
       // TODO
     });
 
     // List Purchased Phones
     //
-    //Future<List<TelephoneNumber>> listPurchasedPhonesV1({ String countryCode }) async
+    //Future<BuiltList<TelephoneNumber>> listPurchasedPhonesV1({ String countryCode }) async
     test('test listPurchasedPhonesV1', () async {
       // TODO
     });
 
     // List Supported Countries
     //
-    //Future<List<CountryInfo>> listSupportedCountriesV1() async
+    //Future<BuiltList<CountryInfo>> listSupportedCountriesV1() async
     test('test listSupportedCountriesV1', () async {
       // TODO
     });

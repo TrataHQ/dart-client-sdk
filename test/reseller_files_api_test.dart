@@ -20,7 +20,7 @@ void main() {
     //
     // Upload file to Trata account to use in AI Agents
     //
-    //Future<List<Files>> uploadResellerFilesV1(List<MultipartFile> files) async
+    //Future<BuiltList<Files>> uploadResellerFilesV1(BuiltList<MultipartFile> files) async
     test('test uploadResellerFilesV1', () async {
       // TODO
     });

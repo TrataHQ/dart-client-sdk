@@ -38,7 +38,7 @@ void main() {
     //
     // List All Actions
     //
-    //Future<List<ActionOutput>> listActionsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<ActionOutput>> listActionsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listActionsV1', () async {
       // TODO
     });

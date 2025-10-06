@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ResellerPaymentAccountDetails
 void main() {
-  final ResellerPaymentAccountDetails? instance = /* ResellerPaymentAccountDetails(...) */ null;
-  // TODO add properties to the entity
+  final instance = ResellerPaymentAccountDetailsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ResellerPaymentAccountDetails, () {
     // String businessName

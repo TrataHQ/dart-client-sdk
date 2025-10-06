@@ -11,7 +11,7 @@ void main() {
     //
     // Get the default pricing for all customers under the reseller organization
     //
-    //Future<List<Price>> getCustomerDefaultPricingV1() async
+    //Future<BuiltList<Price>> getCustomerDefaultPricingV1() async
     test('test getCustomerDefaultPricingV1', () async {
       // TODO
     });

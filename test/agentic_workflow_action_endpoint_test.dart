@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AgenticWorkflowActionEndpoint
 void main() {
-  final AgenticWorkflowActionEndpoint? instance = /* AgenticWorkflowActionEndpoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = AgenticWorkflowActionEndpointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AgenticWorkflowActionEndpoint, () {
     // Agentic workflow id

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserCourseAssignmentAnalyticsResponse
 void main() {
-  final UserCourseAssignmentAnalyticsResponse? instance = /* UserCourseAssignmentAnalyticsResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserCourseAssignmentAnalyticsResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserCourseAssignmentAnalyticsResponse, () {
     // UserCourseAssignment userCourseAssignment
@@ -13,7 +13,7 @@ void main() {
     });
 
     // Analytics for the course for all modules
-    // List<ModuleAnalytics> courseAnalytics
+    // BuiltList<ModuleAnalytics> courseAnalytics
     test('to test the property `courseAnalytics`', () async {
       // TODO
     });

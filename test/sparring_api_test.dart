@@ -38,7 +38,7 @@ void main() {
     //
     // Get virtual prospect associated with an agent
     //
-    //Future<List<VirtualProspectOutput>> getVirtualProspectByAgentIdV1SparrAgentAgentIdVirtualProspectGet(String agentId) async
+    //Future<BuiltList<VirtualProspectOutput>> getVirtualProspectByAgentIdV1SparrAgentAgentIdVirtualProspectGet(String agentId) async
     test('test getVirtualProspectByAgentIdV1SparrAgentAgentIdVirtualProspectGet', () async {
       // TODO
     });
@@ -65,7 +65,7 @@ void main() {
     //
     // List all virtual prospects
     //
-    //Future<List<VirtualProspectOutput>> listVirtualProspectsV1SparrVirtualProspectsGet({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<VirtualProspectOutput>> listVirtualProspectsV1SparrVirtualProspectsGet({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listVirtualProspectsV1SparrVirtualProspectsGet', () async {
       // TODO
     });

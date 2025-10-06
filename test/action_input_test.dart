@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ActionInput
 void main() {
-  final ActionInput? instance = /* ActionInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ActionInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ActionInput, () {
     // Name of the action
@@ -14,7 +14,7 @@ void main() {
     });
 
     // Parameters for the action. It should be a JSON schema object
-    // Map<String, Object> parameters
+    // BuiltMap<String, JsonObject> parameters
     test('to test the property `parameters`', () async {
       // TODO
     });

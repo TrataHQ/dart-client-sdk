@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Condition
 void main() {
-  final Condition? instance = /* Condition(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConditionBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Condition, () {
     // Condition expression to evaluate

@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ValidationError
 void main() {
-  final ValidationError? instance = /* ValidationError(...) */ null;
-  // TODO add properties to the entity
+  final instance = ValidationErrorBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ValidationError, () {
-    // List<LocationInner> loc
+    // BuiltList<LocationInner> loc
     test('to test the property `loc`', () async {
       // TODO
     });

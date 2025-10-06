@@ -30,7 +30,7 @@ void main() {
 
     // Read Connections
     //
-    //Future<List<AgenticWorkflowDbModelsConnection>> readConnectionsV1WorkflowsConnectionsGet({ int skip, int limit }) async
+    //Future<BuiltList<AgenticWorkflowDbModelsConnection>> readConnectionsV1WorkflowsConnectionsGet({ int skip, int limit }) async
     test('test readConnectionsV1WorkflowsConnectionsGet', () async {
       // TODO
     });

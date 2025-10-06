@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for StatsData
 void main() {
-  final StatsData? instance = /* StatsData(...) */ null;
-  // TODO add properties to the entity
+  final instance = StatsDataBuilder();
+  // TODO add properties to the builder and call build()
 
   group(StatsData, () {
     // int noOfProspects

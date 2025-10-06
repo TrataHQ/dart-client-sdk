@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for CommunicationStyle1
 void main() {
-  final CommunicationStyle1? instance = /* CommunicationStyle1(...) */ null;
-  // TODO add properties to the entity
+  final instance = CommunicationStyle1Builder();
+  // TODO add properties to the builder and call build()
 
   group(CommunicationStyle1, () {
   });

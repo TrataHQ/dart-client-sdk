@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for MetricDataPoint
 void main() {
-  final MetricDataPoint? instance = /* MetricDataPoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = MetricDataPointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(MetricDataPoint, () {
     // Metric alias name

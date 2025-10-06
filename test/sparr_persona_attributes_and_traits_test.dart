@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrPersonaAttributesAndTraits
 void main() {
-  final SparrPersonaAttributesAndTraits? instance = /* SparrPersonaAttributesAndTraits(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrPersonaAttributesAndTraitsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrPersonaAttributesAndTraits, () {
     // PatienceLevel1 patienceLevel

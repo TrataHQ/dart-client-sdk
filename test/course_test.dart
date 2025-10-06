@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Course
 void main() {
-  final Course? instance = /* Course(...) */ null;
-  // TODO add properties to the entity
+  final instance = CourseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Course, () {
     // The name of the course
@@ -60,7 +60,7 @@ void main() {
       // TODO
     });
 
-    // List<String> tags
+    // BuiltList<String> tags
     test('to test the property `tags`', () async {
       // TODO
     });

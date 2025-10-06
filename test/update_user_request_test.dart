@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UpdateUserRequest
 void main() {
-  final UpdateUserRequest? instance = /* UpdateUserRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = UpdateUserRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UpdateUserRequest, () {
     // Name of the user

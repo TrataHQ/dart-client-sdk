@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for DialogLine
 void main() {
-  final DialogLine? instance = /* DialogLine(...) */ null;
-  // TODO add properties to the entity
+  final instance = DialogLineBuilder();
+  // TODO add properties to the builder and call build()
 
   group(DialogLine, () {
     // String speaker

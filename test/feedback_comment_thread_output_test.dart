@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FeedbackCommentThreadOutput
 void main() {
-  final FeedbackCommentThreadOutput? instance = /* FeedbackCommentThreadOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = FeedbackCommentThreadOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FeedbackCommentThreadOutput, () {
     // TimestampRange timestampRange
@@ -13,7 +13,7 @@ void main() {
     });
 
     // The comments on the feedback
-    // List<SparrModelsFeedbackFeedbackComment> comments
+    // BuiltList<SparrModelsFeedbackFeedbackComment> comments
     test('to test the property `comments`', () async {
       // TODO
     });

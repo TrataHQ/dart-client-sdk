@@ -23,7 +23,7 @@ void main() {
 
     // Get Subscription Billable Products
     //
-    //Future<List<Price>> getSubscriptionBillableProductsV1() async
+    //Future<BuiltList<Price>> getSubscriptionBillableProductsV1() async
     test('test getSubscriptionBillableProductsV1', () async {
       // TODO
     });

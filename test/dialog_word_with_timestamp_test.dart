@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for DialogWordWithTimestamp
 void main() {
-  final DialogWordWithTimestamp? instance = /* DialogWordWithTimestamp(...) */ null;
-  // TODO add properties to the entity
+  final instance = DialogWordWithTimestampBuilder();
+  // TODO add properties to the builder and call build()
 
   group(DialogWordWithTimestamp, () {
     // String word

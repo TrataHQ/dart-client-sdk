@@ -9,28 +9,28 @@ void main() {
   group(UIApi, () {
     // List Action Templates
     //
-    //Future<List<ActionInput>> listActionTemplatesV1({ String language }) async
+    //Future<BuiltList<ActionInput>> listActionTemplatesV1({ String language }) async
     test('test listActionTemplatesV1', () async {
       // TODO
     });
 
     // List Products
     //
-    //Future<List<ProductWithAgents>> listProductsDetailedV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore, String tags, String productIds }) async
+    //Future<BuiltList<ProductWithAgents>> listProductsDetailedV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore, String tags, String productIds }) async
     test('test listProductsDetailedV1', () async {
       // TODO
     });
 
     // List Prompt Templates
     //
-    //Future<Map<String, PromptTemplate>> listPromptTemplatesV1({ String language }) async
+    //Future<BuiltMap<String, PromptTemplate>> listPromptTemplatesV1({ String language }) async
     test('test listPromptTemplatesV1', () async {
       // TODO
     });
 
     // List Role Templates
     //
-    //Future<List<RoleTemplate>> listRoleTemplatesV1({ String language }) async
+    //Future<BuiltList<RoleTemplate>> listRoleTemplatesV1({ String language }) async
     test('test listRoleTemplatesV1', () async {
       // TODO
     });

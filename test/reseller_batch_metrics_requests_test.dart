@@ -3,16 +3,16 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ResellerBatchMetricsRequests
 void main() {
-  final ResellerBatchMetricsRequests? instance = /* ResellerBatchMetricsRequests(...) */ null;
-  // TODO add properties to the entity
+  final instance = ResellerBatchMetricsRequestsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ResellerBatchMetricsRequests, () {
-    // List<MetricsRequestInput> requests
+    // BuiltList<MetricsRequestInput> requests
     test('to test the property `requests`', () async {
       // TODO
     });
 
-    // List<String> organizations
+    // BuiltList<String> organizations
     test('to test the property `organizations`', () async {
       // TODO
     });

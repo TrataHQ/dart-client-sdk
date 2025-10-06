@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for VoiceOutput
 void main() {
-  final VoiceOutput? instance = /* VoiceOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = VoiceOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(VoiceOutput, () {
     // String gender

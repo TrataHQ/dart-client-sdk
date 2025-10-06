@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GuestOutput
 void main() {
-  final GuestOutput? instance = /* GuestOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GuestOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GuestOutput, () {
     // String id

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowActivityInfo
 void main() {
-  final WorkflowActivityInfo? instance = /* WorkflowActivityInfo(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowActivityInfoBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowActivityInfo, () {
     // String stepName
@@ -17,12 +17,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> input
+    // BuiltMap<String, JsonObject> input
     test('to test the property `input`', () async {
       // TODO
     });
 
-    // Map<String, Object> result
+    // BuiltMap<String, JsonObject> result
     test('to test the property `result`', () async {
       // TODO
     });

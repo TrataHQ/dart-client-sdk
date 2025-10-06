@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrDbModelsGoal
 void main() {
-  final SparrDbModelsGoal? instance = /* SparrDbModelsGoal(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrDbModelsGoalBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrDbModelsGoal, () {
     // The name of the goals collection
@@ -49,17 +49,17 @@ void main() {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> processGoals
+    // BuiltList<SparrModelsScenarioGoal> processGoals
     test('to test the property `processGoals`', () async {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> skillsGoals
+    // BuiltList<SparrModelsScenarioGoal> skillsGoals
     test('to test the property `skillsGoals`', () async {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> communicationGoals
+    // BuiltList<SparrModelsScenarioGoal> communicationGoals
     test('to test the property `communicationGoals`', () async {
       // TODO
     });

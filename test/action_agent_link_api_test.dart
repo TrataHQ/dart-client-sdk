@@ -29,7 +29,7 @@ void main() {
     //
     // List All Actions Linked to a Specific Agent
     //
-    //Future<List<ActionOutput>> listActionsOfAgentV1(String agentId) async
+    //Future<BuiltList<ActionOutput>> listActionsOfAgentV1(String agentId) async
     test('test listActionsOfAgentV1', () async {
       // TODO
     });

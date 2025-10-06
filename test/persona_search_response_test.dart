@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for PersonaSearchResponse
 void main() {
-  final PersonaSearchResponse? instance = /* PersonaSearchResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = PersonaSearchResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(PersonaSearchResponse, () {
-    // List<Persona> items
+    // BuiltList<PersonaOutput> items
     test('to test the property `items`', () async {
       // TODO
     });

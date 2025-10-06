@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserData
 void main() {
-  final UserData? instance = /* UserData(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserDataBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserData, () {
     // Email of the user

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for CreateScenarioRequest
 void main() {
-  final CreateScenarioRequest? instance = /* CreateScenarioRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = CreateScenarioRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(CreateScenarioRequest, () {
     // The name of the scenario
@@ -20,7 +20,7 @@ void main() {
     });
 
     // The objections to be handled for the scenario
-    // List<Objection> objections
+    // BuiltList<Objection> objections
     test('to test the property `objections`', () async {
       // TODO
     });
@@ -36,13 +36,13 @@ void main() {
     });
 
     // The goals to be achieved for the scenario
-    // List<GoalInput> goals
+    // BuiltList<GoalInput> goals
     test('to test the property `goals`', () async {
       // TODO
     });
 
     // The playbook to be followed for the scenario
-    // List<Step> playbook
+    // BuiltList<Step> playbook
     test('to test the property `playbook`', () async {
       // TODO
     });

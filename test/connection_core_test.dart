@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConnectionCore
 void main() {
-  final ConnectionCore? instance = /* ConnectionCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConnectionCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConnectionCore, () {
     // Credentials credentials
@@ -35,7 +35,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> connectionMetaData
+    // BuiltMap<String, JsonObject> connectionMetaData
     test('to test the property `connectionMetaData`', () async {
       // TODO
     });

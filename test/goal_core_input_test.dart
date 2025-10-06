@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalCoreInput
 void main() {
-  final GoalCoreInput? instance = /* GoalCoreInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalCoreInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalCoreInput, () {
     // The name of the goals collection
@@ -19,17 +19,17 @@ void main() {
       // TODO
     });
 
-    // List<GoalInput> processGoals
+    // BuiltList<GoalInput> processGoals
     test('to test the property `processGoals`', () async {
       // TODO
     });
 
-    // List<GoalInput> skillsGoals
+    // BuiltList<GoalInput> skillsGoals
     test('to test the property `skillsGoals`', () async {
       // TODO
     });
 
-    // List<GoalInput> communicationGoals
+    // BuiltList<GoalInput> communicationGoals
     test('to test the property `communicationGoals`', () async {
       // TODO
     });

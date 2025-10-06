@@ -20,7 +20,7 @@ void main() {
     //
     // Upload audio file to Trata account to use in AI Agents
     //
-    //Future<List<Files>> uploadAudioFileV1(List<MultipartFile> files, { String validator }) async
+    //Future<BuiltList<Files>> uploadAudioFileV1(BuiltList<MultipartFile> files, { String validator }) async
     test('test uploadAudioFileV1', () async {
       // TODO
     });
@@ -29,7 +29,7 @@ void main() {
     //
     // Upload file to Trata account to use in AI Agents
     //
-    //Future<List<Files>> uploadFileV1(List<MultipartFile> files, { String validator }) async
+    //Future<BuiltList<Files>> uploadFileV1(BuiltList<MultipartFile> files, { String validator }) async
     test('test uploadFileV1', () async {
       // TODO
     });

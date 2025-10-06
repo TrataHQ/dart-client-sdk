@@ -16,6 +16,15 @@ void main() {
       // TODO
     });
 
+    // Generate LiveKit Token
+    //
+    // Generate LiveKit participant token for existing connection
+    //
+    //Future<JsonObject> generateLiveKitToken(LiveKitTokenRequest liveKitTokenRequest) async
+    test('test generateLiveKitToken', () async {
+      // TODO
+    });
+
     // Get Audio Stream XML For Plivo
     //
     // Get the audio stream xml for Plivo to start a voice conversation
@@ -29,7 +38,7 @@ void main() {
     //
     // List connections
     //
-    //Future<List<ConnectionOutput>> listConnections({ String sourceName, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<ConnectionOutput>> listConnections({ String sourceName, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listConnections', () async {
       // TODO
     });

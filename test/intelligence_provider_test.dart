@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for IntelligenceProvider
 void main() {
-  final IntelligenceProvider? instance = /* IntelligenceProvider(...) */ null;
-  // TODO add properties to the entity
+  final instance = IntelligenceProviderBuilder();
+  // TODO add properties to the builder and call build()
 
   group(IntelligenceProvider, () {
     // String providerName
@@ -17,7 +17,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> providerProps
+    // BuiltMap<String, JsonObject> providerProps
     test('to test the property `providerProps`', () async {
       // TODO
     });

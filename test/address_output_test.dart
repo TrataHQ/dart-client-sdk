@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AddressOutput
 void main() {
-  final AddressOutput? instance = /* AddressOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = AddressOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AddressOutput, () {
     // String line1

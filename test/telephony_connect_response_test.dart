@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TelephonyConnectResponse
 void main() {
-  final TelephonyConnectResponse? instance = /* TelephonyConnectResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = TelephonyConnectResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TelephonyConnectResponse, () {
     // Whether the connection was successful

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AgentsInner
 void main() {
-  final AgentsInner? instance = /* AgentsInner(...) */ null;
-  // TODO add properties to the entity
+  final instance = AgentsInnerBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AgentsInner, () {
     // String id
@@ -57,7 +57,7 @@ void main() {
       // TODO
     });
 
-    // List<String> boostedKeywords
+    // BuiltList<String> boostedKeywords
     test('to test the property `boostedKeywords`', () async {
       // TODO
     });

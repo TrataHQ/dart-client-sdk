@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AppActionEntity
 void main() {
-  final AppActionEntity? instance = /* AppActionEntity(...) */ null;
-  // TODO add properties to the entity
+  final instance = AppActionEntityBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AppActionEntity, () {
     // AppActionType actionType
@@ -13,13 +13,13 @@ void main() {
     });
 
     // JSON Schema for the step data
-    // Map<String, Object> dataSchema
+    // BuiltMap<String, JsonObject> dataSchema
     test('to test the property `dataSchema`', () async {
       // TODO
     });
 
     // JSON Schema for the UI representation
-    // Map<String, Object> uiSchema
+    // BuiltMap<String, JsonObject> uiSchema
     test('to test the property `uiSchema`', () async {
       // TODO
     });

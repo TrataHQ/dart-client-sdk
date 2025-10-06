@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ActionOutput
 void main() {
-  final ActionOutput? instance = /* ActionOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ActionOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ActionOutput, () {
     // String id
@@ -27,12 +27,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> parameters
+    // BuiltMap<String, JsonObject> parameters
     test('to test the property `parameters`', () async {
       // TODO
     });
 
-    // Map<String, Object> endpoint
+    // BuiltMap<String, JsonObject> endpoint
     test('to test the property `endpoint`', () async {
       // TODO
     });

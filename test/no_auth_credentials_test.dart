@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for NoAuthCredentials
 void main() {
-  final NoAuthCredentials? instance = /* NoAuthCredentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = NoAuthCredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(NoAuthCredentials, () {
     // Credential type identifier

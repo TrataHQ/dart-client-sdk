@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Credit
 void main() {
-  final Credit? instance = /* Credit(...) */ null;
-  // TODO add properties to the entity
+  final instance = CreditBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Credit, () {
     // String id

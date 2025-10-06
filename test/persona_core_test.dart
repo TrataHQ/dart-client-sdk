@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for PersonaCore
 void main() {
-  final PersonaCore? instance = /* PersonaCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = PersonaCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(PersonaCore, () {
     // The name of the persona
@@ -42,7 +42,7 @@ void main() {
     });
 
     // The work history of the persona
-    // List<SparrWorkDetails> workHistory
+    // BuiltList<SparrWorkDetails> workHistory
     test('to test the property `workHistory`', () async {
       // TODO
     });

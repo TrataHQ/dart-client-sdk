@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AppResponse
 void main() {
-  final AppResponse? instance = /* AppResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = AppResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AppResponse, () {
     // App app
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<AppAction> actions
+    // BuiltList<AppAction> actions
     test('to test the property `actions`', () async {
       // TODO
     });

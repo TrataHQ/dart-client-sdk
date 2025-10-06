@@ -29,7 +29,7 @@ abstract class ConnectionSource implements Built<ConnectionSource, ConnectionSou
   /// Name of the source
   @BuiltValueField(wireName: r'sourceName')
   ConnectionSourceSourceNameEnum? get sourceName;
-  // enum sourceNameEnum {  TWILIO,  PLIVO,  BROWSER,  };
+  // enum sourceNameEnum {  TWILIO,  PLIVO,  BROWSER,  LIVEKIT,  };
 
   ConnectionSource._();
 
@@ -156,6 +156,9 @@ class ConnectionSourceSourceNameEnum extends EnumClass {
   /// Name of the source
   @BuiltValueEnumConst(wireName: r'BROWSER')
   static const ConnectionSourceSourceNameEnum BROWSER = _$connectionSourceSourceNameEnum_BROWSER;
+  /// Name of the source
+  @BuiltValueEnumConst(wireName: r'LIVEKIT')
+  static const ConnectionSourceSourceNameEnum LIVEKIT = _$connectionSourceSourceNameEnum_LIVEKIT;
   /// Name of the source
   @BuiltValueEnumConst(wireName: r'unknown_default_open_api', fallback: true)
   static const ConnectionSourceSourceNameEnum unknownDefaultOpenApi = _$connectionSourceSourceNameEnum_unknownDefaultOpenApi;

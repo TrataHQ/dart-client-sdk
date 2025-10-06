@@ -3,22 +3,29 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrInitializeWorkspacePayload
 void main() {
-  final SparrInitializeWorkspacePayload? instance = /* SparrInitializeWorkspacePayload(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrInitializeWorkspacePayloadBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrInitializeWorkspacePayload, () {
+    // Industry where the workspace belongs to
     // String industry
     test('to test the property `industry`', () async {
       // TODO
     });
 
+    // Sub Industry where the workspace belongs to
     // String subIndustry
     test('to test the property `subIndustry`', () async {
       // TODO
     });
 
-    // List<String> files
+    // BuiltList<String> files
     test('to test the property `files`', () async {
+      // TODO
+    });
+
+    // BuiltList<String> audioFiles
+    test('to test the property `audioFiles`', () async {
       // TODO
     });
 

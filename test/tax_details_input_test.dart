@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TaxDetailsInput
 void main() {
-  final TaxDetailsInput? instance = /* TaxDetailsInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = TaxDetailsInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TaxDetailsInput, () {
     // Tax identifier
@@ -13,7 +13,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> taxProps
+    // BuiltMap<String, JsonObject> taxProps
     test('to test the property `taxProps`', () async {
       // TODO
     });

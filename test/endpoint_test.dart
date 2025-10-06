@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Endpoint
 void main() {
-  final Endpoint? instance = /* Endpoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = EndpointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Endpoint, () {
     // Action endpoint URL
@@ -37,12 +37,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> headers
+    // BuiltMap<String, JsonObject> headers
     test('to test the property `headers`', () async {
       // TODO
     });
 
-    // Map<String, Object> payload
+    // BuiltMap<String, JsonObject> payload
     test('to test the property `payload`', () async {
       // TODO
     });

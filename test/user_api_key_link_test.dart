@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserApiKeyLink
 void main() {
-  final UserApiKeyLink? instance = /* UserApiKeyLink(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserApiKeyLinkBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserApiKeyLink, () {
     // String id

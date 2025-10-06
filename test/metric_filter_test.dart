@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for MetricFilter
 void main() {
-  final MetricFilter? instance = /* MetricFilter(...) */ null;
-  // TODO add properties to the entity
+  final instance = MetricFilterBuilder();
+  // TODO add properties to the builder and call build()
 
   group(MetricFilter, () {
     // Field name to filter on

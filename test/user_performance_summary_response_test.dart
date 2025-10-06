@@ -3,24 +3,24 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserPerformanceSummaryResponse
 void main() {
-  final UserPerformanceSummaryResponse? instance = /* UserPerformanceSummaryResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserPerformanceSummaryResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserPerformanceSummaryResponse, () {
     // Start date of the analytics range
-    // DateTime startDate
+    // Date startDate
     test('to test the property `startDate`', () async {
       // TODO
     });
 
     // End date of the analytics range
-    // DateTime endDate
+    // Date endDate
     test('to test the property `endDate`', () async {
       // TODO
     });
 
     // List of user performance summaries
-    // List<UserPerformanceSummary> users
+    // BuiltList<UserPerformanceSummary> users
     test('to test the property `users`', () async {
       // TODO
     });

@@ -54,7 +54,7 @@ void main() {
     //
     // Get customer credits
     //
-    //Future<List<Credit>> getCustomerCreditsV1() async
+    //Future<BuiltList<Credit>> getCustomerCreditsV1() async
     test('test getCustomerCreditsV1', () async {
       // TODO
     });
@@ -63,7 +63,7 @@ void main() {
     //
     // Get customer pricing
     //
-    //Future<List<Price>> getCustomerPricingV1() async
+    //Future<BuiltList<Price>> getCustomerPricingV1() async
     test('test getCustomerPricingV1', () async {
       // TODO
     });
@@ -93,7 +93,7 @@ void main() {
     //
     // List of all open invites from the organization
     //
-    //Future<List<GuestOutput>> listInvitesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<GuestOutput>> listInvitesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listInvitesV1', () async {
       // TODO
     });
@@ -102,7 +102,7 @@ void main() {
     //
     // Lists all users under the user's organization
     //
-    //Future<List<User>> listUsersV1({ bool showResellerOwner, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<User>> listUsersV1({ bool showResellerOwner, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listUsersV1', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for InternalActionEndpoint
 void main() {
-  final InternalActionEndpoint? instance = /* InternalActionEndpoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = InternalActionEndpointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(InternalActionEndpoint, () {
     // Module where the action is defined

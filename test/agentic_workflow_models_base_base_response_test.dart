@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AgenticWorkflowModelsBaseBaseResponse
 void main() {
-  final AgenticWorkflowModelsBaseBaseResponse? instance = /* AgenticWorkflowModelsBaseBaseResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = AgenticWorkflowModelsBaseBaseResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AgenticWorkflowModelsBaseBaseResponse, () {
     // The message of the response

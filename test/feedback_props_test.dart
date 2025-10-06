@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FeedbackProps
 void main() {
-  final FeedbackProps? instance = /* FeedbackProps(...) */ null;
-  // TODO add properties to the entity
+  final instance = FeedbackPropsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FeedbackProps, () {
     // LiveFeedbackProps liveFeedbackProps
@@ -12,8 +12,7 @@ void main() {
       // TODO
     });
 
-    // The properties of the sparring feedback
-    // Object sparrFeedbackProps
+    // SparrFeedbackProps sparrFeedbackProps
     test('to test the property `sparrFeedbackProps`', () async {
       // TODO
     });

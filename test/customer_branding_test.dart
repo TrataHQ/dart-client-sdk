@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for CustomerBranding
 void main() {
-  final CustomerBranding? instance = /* CustomerBranding(...) */ null;
-  // TODO add properties to the entity
+  final instance = CustomerBrandingBuilder();
+  // TODO add properties to the builder and call build()
 
   group(CustomerBranding, () {
     // String name

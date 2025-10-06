@@ -38,7 +38,7 @@ void main() {
     //
     // List All Hives
     //
-    //Future<List<Hive>> listHivesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<Hive>> listHivesV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listHivesV1', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TimestampRange
 void main() {
-  final TimestampRange? instance = /* TimestampRange(...) */ null;
-  // TODO add properties to the entity
+  final instance = TimestampRangeBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TimestampRange, () {
     // The start timestamp of the comment. In the format minutes:seconds

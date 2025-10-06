@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalsSearchResponse
 void main() {
-  final GoalsSearchResponse? instance = /* GoalsSearchResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalsSearchResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalsSearchResponse, () {
-    // List<SparrDbModelsGoal> items
+    // BuiltList<SparrDbModelsGoal> items
     test('to test the property `items`', () async {
       // TODO
     });

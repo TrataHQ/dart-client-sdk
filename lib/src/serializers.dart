@@ -176,6 +176,7 @@ import 'package:trata_dart_client_sdk/src/model/internal_action_endpoint.dart';
 import 'package:trata_dart_client_sdk/src/model/language.dart';
 import 'package:trata_dart_client_sdk/src/model/language_accent_combo.dart';
 import 'package:trata_dart_client_sdk/src/model/live_feedback_props.dart';
+import 'package:trata_dart_client_sdk/src/model/live_kit_token_request.dart';
 import 'package:trata_dart_client_sdk/src/model/location_inner.dart';
 import 'package:trata_dart_client_sdk/src/model/longest_monologue.dart';
 import 'package:trata_dart_client_sdk/src/model/metric_data_point.dart';
@@ -509,6 +510,7 @@ part 'serializers.g.dart';
   Language,
   LanguageAccentCombo,
   LiveFeedbackProps,
+  LiveKitTokenRequest,
   LocationInner,
   LongestMonologue,
   MetricDataPoint,

@@ -3,16 +3,16 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsAnalyticsBatchMetricsRequests
 void main() {
-  final SparrModelsAnalyticsBatchMetricsRequests? instance = /* SparrModelsAnalyticsBatchMetricsRequests(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsAnalyticsBatchMetricsRequestsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsAnalyticsBatchMetricsRequests, () {
-    // List<SparrModelsAnalyticsMetricsRequest> requests
+    // BuiltList<SparrModelsAnalyticsMetricsRequest> requests
     test('to test the property `requests`', () async {
       // TODO
     });
 
-    // List<String> userIds
+    // BuiltList<String> userIds
     test('to test the property `userIds`', () async {
       // TODO
     });

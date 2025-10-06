@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OAuthCredentials
 void main() {
-  final OAuthCredentials? instance = /* OAuthCredentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = OAuthCredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OAuthCredentials, () {
     // Credential type identifier

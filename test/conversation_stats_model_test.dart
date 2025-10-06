@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationStatsModel
 void main() {
-  final ConversationStatsModel? instance = /* ConversationStatsModel(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationStatsModelBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationStatsModel, () {
     // Total number of dialogs in the conversation

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BasicCredentials
 void main() {
-  final BasicCredentials? instance = /* BasicCredentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = BasicCredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(BasicCredentials, () {
     // Email of the user

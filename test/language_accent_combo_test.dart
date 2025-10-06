@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for LanguageAccentCombo
 void main() {
-  final LanguageAccentCombo? instance = /* LanguageAccentCombo(...) */ null;
-  // TODO add properties to the entity
+  final instance = LanguageAccentComboBuilder();
+  // TODO add properties to the builder and call build()
 
   group(LanguageAccentCombo, () {
     // Language language

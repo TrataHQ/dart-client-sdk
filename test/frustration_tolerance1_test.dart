@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FrustrationTolerance1
 void main() {
-  final FrustrationTolerance1? instance = /* FrustrationTolerance1(...) */ null;
-  // TODO add properties to the entity
+  final instance = FrustrationTolerance1Builder();
+  // TODO add properties to the builder and call build()
 
   group(FrustrationTolerance1, () {
   });

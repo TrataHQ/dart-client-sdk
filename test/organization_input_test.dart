@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OrganizationInput
 void main() {
-  final OrganizationInput? instance = /* OrganizationInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = OrganizationInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OrganizationInput, () {
     // Name of the organization
@@ -23,7 +23,7 @@ void main() {
       // TODO
     });
 
-    // List<ExternalServiceProviderInput> externalReferenceIds
+    // BuiltList<ExternalServiceProviderInput> externalReferenceIds
     test('to test the property `externalReferenceIds`', () async {
       // TODO
     });

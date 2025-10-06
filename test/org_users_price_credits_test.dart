@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OrgUsersPriceCredits
 void main() {
-  final OrgUsersPriceCredits? instance = /* OrgUsersPriceCredits(...) */ null;
-  // TODO add properties to the entity
+  final instance = OrgUsersPriceCreditsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OrgUsersPriceCredits, () {
     // OrganizationOutput organization
@@ -12,17 +12,17 @@ void main() {
       // TODO
     });
 
-    // List<User> users
+    // BuiltList<User> users
     test('to test the property `users`', () async {
       // TODO
     });
 
-    // List<Price> prices
+    // BuiltList<Price> prices
     test('to test the property `prices`', () async {
       // TODO
     });
 
-    // List<Credit> credits
+    // BuiltList<Credit> credits
     test('to test the property `credits`', () async {
       // TODO
     });

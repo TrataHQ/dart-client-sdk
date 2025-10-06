@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserPayload
 void main() {
-  final UserPayload? instance = /* UserPayload(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserPayloadBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserPayload, () {
     // String email

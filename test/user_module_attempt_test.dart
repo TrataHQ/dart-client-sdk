@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserModuleAttempt
 void main() {
-  final UserModuleAttempt? instance = /* UserModuleAttempt(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserModuleAttemptBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserModuleAttempt, () {
     // The ID of the user who is taking the module

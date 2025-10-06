@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsFeedbackFeedbackComment
 void main() {
-  final SparrModelsFeedbackFeedbackComment? instance = /* SparrModelsFeedbackFeedbackComment(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsFeedbackFeedbackCommentBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsFeedbackFeedbackComment, () {
     // The ID of the user who made the comment

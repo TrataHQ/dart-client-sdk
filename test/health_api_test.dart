@@ -11,7 +11,7 @@ void main() {
     //
     // Heart Beat check to check the health of Trata Backend
     //
-    //Future<Map<String, Object>> statusStatusGet() async
+    //Future<BuiltMap<String, JsonObject>> statusStatusGet() async
     test('test statusStatusGet', () async {
       // TODO
     });
@@ -20,7 +20,7 @@ void main() {
     //
     // Heart Beat check to check the health of Workflow Service
     //
-    //Future<Map<String, Object>> statusWorkflowsStatusGet() async
+    //Future<BuiltMap<String, JsonObject>> statusWorkflowsStatusGet() async
     test('test statusWorkflowsStatusGet', () async {
       // TODO
     });

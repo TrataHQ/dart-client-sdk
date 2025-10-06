@@ -90,7 +90,7 @@ void main() {
     //
     // Create a new persona
     //
-    //Future<Persona> createPersonaV1(PersonaCore personaCore) async
+    //Future<PersonaOutput> createPersonaV1(PersonaCore personaCore) async
     test('test createPersonaV1', () async {
       // TODO
     });
@@ -237,6 +237,24 @@ void main() {
       // TODO
     });
 
+    // Generate Persona
+    //
+    // Generate a persona
+    //
+    //Future<PersonaOutput> generatePersonaV1(GeneratePersona generatePersona) async
+    test('test generatePersonaV1', () async {
+      // TODO
+    });
+
+    // Generate Scenario
+    //
+    // Generate a scenario
+    //
+    //Future<ScenarioOutput> generateScenarioV1(GenerateScenario generateScenario) async
+    test('test generateScenarioV1', () async {
+      // TODO
+    });
+
     // Get Course
     //
     // Get a specific course by ID
@@ -250,7 +268,7 @@ void main() {
     //
     // Get credits
     //
-    //Future<List<Credit>> getCreditsV1() async
+    //Future<BuiltList<Credit>> getCreditsV1() async
     test('test getCreditsV1', () async {
       // TODO
     });
@@ -259,7 +277,7 @@ void main() {
     //
     // Get all entities of a type that have a specific tag
     //
-    //Future<List<EntityTag>> getEntitiesByTagV1SparrEntityTagsEntityTypeByTagTagNameGet(String entityType, String tagName) async
+    //Future<BuiltList<EntityTag>> getEntitiesByTagV1SparrEntityTagsEntityTypeByTagTagNameGet(String entityType, String tagName) async
     test('test getEntitiesByTagV1SparrEntityTagsEntityTypeByTagTagNameGet', () async {
       // TODO
     });
@@ -268,7 +286,7 @@ void main() {
     //
     // Get all tags for an entity
     //
-    //Future<List<EntityTag>> getEntityTagsV1SparrEntityTagsEntityTypeEntityIdTagsGet(String entityType, String entityId) async
+    //Future<BuiltList<EntityTag>> getEntityTagsV1SparrEntityTagsEntityTypeEntityIdTagsGet(String entityType, String entityId) async
     test('test getEntityTagsV1SparrEntityTagsEntityTypeEntityIdTagsGet', () async {
       // TODO
     });
@@ -329,7 +347,7 @@ void main() {
     //
     // Get a specific persona by ID that is either directly owned or available through reseller course assignments
     //
-    //Future<Persona> getPersonaV1(String personaId) async
+    //Future<PersonaOutput> getPersonaV1(String personaId) async
     test('test getPersonaV1', () async {
       // TODO
     });
@@ -338,7 +356,7 @@ void main() {
     //
     // Get pricing
     //
-    //Future<List<Price>> getPricingV1() async
+    //Future<BuiltList<Price>> getPricingV1() async
     test('test getPricingV1', () async {
       // TODO
     });
@@ -374,7 +392,7 @@ void main() {
     //
     // Import a persona from LinkedIn URL
     //
-    //Future<Persona> importLinkedinPersonaV1(String linkedinUrl) async
+    //Future<PersonaOutput> importLinkedinPersonaV1(String linkedinUrl) async
     test('test importLinkedinPersonaV1', () async {
       // TODO
     });
@@ -392,7 +410,7 @@ void main() {
     //
     // Get all courses including reseller assignments
     //
-    //Future<List<CourseResponse>> listCoursesV1({ int skip, int limit, String status }) async
+    //Future<BuiltList<CourseResponse>> listCoursesV1({ int skip, int limit, String status }) async
     test('test listCoursesV1', () async {
       // TODO
     });
@@ -401,14 +419,14 @@ void main() {
     //
     // Get all evaluator that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Evaluator>> listEvaluatorV1({ int skip, int limit }) async
+    //Future<BuiltList<Evaluator>> listEvaluatorV1({ int skip, int limit }) async
     test('test listEvaluatorV1', () async {
       // TODO
     });
 
     // List Feedback Comments
     //
-    //Future<List<SparrDbModelsFeedbackComment>> listFeedbackCommentsV1({ int skip, int limit, String feedbackId }) async
+    //Future<BuiltList<SparrDbModelsFeedbackComment>> listFeedbackCommentsV1({ int skip, int limit, String feedbackId }) async
     test('test listFeedbackCommentsV1', () async {
       // TODO
     });
@@ -417,7 +435,7 @@ void main() {
     //
     // Get all feedbacks
     //
-    //Future<List<Feedback>> listFeedbacksV1({ int skip, int limit, DateTime fromDate, DateTime toDate, String userFilter, String statusFilter, String scenarioFilter }) async
+    //Future<BuiltList<Feedback>> listFeedbacksV1({ int skip, int limit, DateTime fromDate, DateTime toDate, String userFilter, String statusFilter, String scenarioFilter }) async
     test('test listFeedbacksV1', () async {
       // TODO
     });
@@ -426,7 +444,7 @@ void main() {
     //
     // Get all goals that are either directly owned or available through reseller course assignments
     //
-    //Future<List<SparrDbModelsGoal>> listGoalsV1({ int skip, int limit }) async
+    //Future<BuiltList<SparrDbModelsGoal>> listGoalsV1({ int skip, int limit }) async
     test('test listGoalsV1', () async {
       // TODO
     });
@@ -435,7 +453,7 @@ void main() {
     //
     // Get all personas that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Persona>> listPersonasV1({ int skip, int limit, String tags }) async
+    //Future<BuiltList<PersonaOutput>> listPersonasV1({ int skip, int limit, String tags }) async
     test('test listPersonasV1', () async {
       // TODO
     });
@@ -444,7 +462,7 @@ void main() {
     //
     // Get all scenarios that are either directly owned or available through reseller course assignments
     //
-    //Future<List<ScenarioResponse>> listScenariosV1({ int skip, int limit, String tags }) async
+    //Future<BuiltList<ScenarioResponse>> listScenariosV1({ int skip, int limit, String tags }) async
     test('test listScenariosV1', () async {
       // TODO
     });
@@ -453,7 +471,7 @@ void main() {
     //
     // Get all trackers that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Tracker>> listTrackerV1({ int skip, int limit }) async
+    //Future<BuiltList<Tracker>> listTrackerV1({ int skip, int limit }) async
     test('test listTrackerV1', () async {
       // TODO
     });
@@ -462,7 +480,7 @@ void main() {
     //
     // Get all course assignments for a user with analytics
     //
-    //Future<List<UserCourseAssignmentAnalyticsResponse>> listUserAssignmentsV1(String userId) async
+    //Future<BuiltList<UserCourseAssignmentAnalyticsResponse>> listUserAssignmentsV1(String userId) async
     test('test listUserAssignmentsV1', () async {
       // TODO
     });
@@ -471,7 +489,7 @@ void main() {
     //
     // Get all module attempts with module information for a user in a specific course
     //
-    //Future<List<UserModuleAttemptResponse>> listUserCourseAttemptsV1(String courseId, String userId, { int skip, int limit }) async
+    //Future<BuiltList<UserModuleAttemptResponse>> listUserCourseAttemptsV1(String courseId, String userId, { int skip, int limit }) async
     test('test listUserCourseAttemptsV1', () async {
       // TODO
     });
@@ -480,7 +498,7 @@ void main() {
     //
     // Get all module attempts for a user
     //
-    //Future<List<UserModuleAttemptResponse>> listUserModuleAttemptsV1(String moduleId, String userId) async
+    //Future<BuiltList<UserModuleAttemptResponse>> listUserModuleAttemptsV1(String moduleId, String userId) async
     test('test listUserModuleAttemptsV1', () async {
       // TODO
     });
@@ -534,7 +552,7 @@ void main() {
     //
     // Heart Beat check to check the health of Sparr Service
     //
-    //Future<Map<String, Object>> statusSparrStatusGet() async
+    //Future<BuiltMap<String, JsonObject>> statusSparrStatusGet() async
     test('test statusSparrStatusGet', () async {
       // TODO
     });
@@ -595,7 +613,7 @@ void main() {
     //
     // Update a persona
     //
-    //Future<Persona> updatePersonaV1(String personaId, PersonaCore personaCore) async
+    //Future<PersonaOutput> updatePersonaV1(String personaId, PersonaCore personaCore) async
     test('test updatePersonaV1', () async {
       // TODO
     });
@@ -622,7 +640,7 @@ void main() {
     //
     // Upload multiple files and create file records. Maximum 5 files per request, each file max 10MB.
     //
-    //Future<List<File>> uploadFilesV1(List<MultipartFile> files) async
+    //Future<BuiltList<File>> uploadFilesV1(BuiltList<MultipartFile> files) async
     test('test uploadFilesV1', () async {
       // TODO
     });

@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for NextStepResolver
 void main() {
-  final NextStepResolver? instance = /* NextStepResolver(...) */ null;
-  // TODO add properties to the entity
+  final instance = NextStepResolverBuilder();
+  // TODO add properties to the builder and call build()
 
   group(NextStepResolver, () {
-    // List<Condition> conditions
+    // BuiltList<Condition> conditions
     test('to test the property `conditions`', () async {
       // TODO
     });

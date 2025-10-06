@@ -3,12 +3,12 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowCore
 void main() {
-  final WorkflowCore? instance = /* WorkflowCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowCore, () {
     // The steps of the workflow
-    // Map<String, WorkflowStepInput> steps
+    // BuiltMap<String, WorkflowStepInput> steps
     test('to test the property `steps`', () async {
       // TODO
     });

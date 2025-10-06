@@ -11,7 +11,7 @@ void main() {
     //
     // Get List Of Voices Available For Sparr
     //
-    //Future<List<VoiceModel>> listSparrVoiceModelsV1() async
+    //Future<BuiltList<VoiceModel>> listSparrVoiceModelsV1() async
     test('test listSparrVoiceModelsV1', () async {
       // TODO
     });
@@ -20,7 +20,7 @@ void main() {
     //
     // Get List Of Voices Available For Conversations
     //
-    //Future<List<VoiceModel>> listVoiceModelsV1() async
+    //Future<BuiltList<VoiceModel>> listVoiceModelsV1() async
     test('test listVoiceModelsV1', () async {
       // TODO
     });

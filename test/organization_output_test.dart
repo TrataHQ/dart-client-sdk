@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OrganizationOutput
 void main() {
-  final OrganizationOutput? instance = /* OrganizationOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = OrganizationOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OrganizationOutput, () {
     // AgentConfig config
@@ -22,17 +22,17 @@ void main() {
       // TODO
     });
 
-    // List<ExternalServiceProviderOutput> externalReferenceIds
+    // BuiltList<ExternalServiceProviderOutput> externalReferenceIds
     test('to test the property `externalReferenceIds`', () async {
       // TODO
     });
 
-    // Map<String, Object> internalProps
+    // BuiltMap<String, JsonObject> internalProps
     test('to test the property `internalProps`', () async {
       // TODO
     });
 
-    // Map<String, Object> adminProps
+    // BuiltMap<String, JsonObject> adminProps
     test('to test the property `adminProps`', () async {
       // TODO
     });

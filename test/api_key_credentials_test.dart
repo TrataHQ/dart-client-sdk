@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ApiKeyCredentials
 void main() {
-  final ApiKeyCredentials? instance = /* ApiKeyCredentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = ApiKeyCredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ApiKeyCredentials, () {
     // The API key for the app

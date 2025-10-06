@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AIAgentInput
 void main() {
-  final AIAgentInput? instance = /* AIAgentInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = AIAgentInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AIAgentInput, () {
     // Name of the AI agent
@@ -52,7 +52,7 @@ void main() {
       // TODO
     });
 
-    // List<String> boostedKeywords
+    // BuiltList<String> boostedKeywords
     test('to test the property `boostedKeywords`', () async {
       // TODO
     });

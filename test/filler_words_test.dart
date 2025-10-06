@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FillerWords
 void main() {
-  final FillerWords? instance = /* FillerWords(...) */ null;
-  // TODO add properties to the entity
+  final instance = FillerWordsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FillerWords, () {
-    // Map<String, int> words
+    // BuiltMap<String, int> words
     test('to test the property `words`', () async {
       // TODO
     });

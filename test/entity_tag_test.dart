@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for EntityTag
 void main() {
-  final EntityTag? instance = /* EntityTag(...) */ null;
-  // TODO add properties to the entity
+  final instance = EntityTagBuilder();
+  // TODO add properties to the builder and call build()
 
   group(EntityTag, () {
     // The user who created.

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for HiveContentOutput
 void main() {
-  final HiveContentOutput? instance = /* HiveContentOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = HiveContentOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(HiveContentOutput, () {
     // HiveType hiveType
@@ -17,17 +17,17 @@ void main() {
       // TODO
     });
 
-    // List<Files> files
+    // BuiltList<Files> files
     test('to test the property `files`', () async {
       // TODO
     });
 
-    // Map<String, Object> hiveProps
+    // BuiltMap<String, JsonObject> hiveProps
     test('to test the property `hiveProps`', () async {
       // TODO
     });
 
-    // Map<String, Object> internalProps
+    // BuiltMap<String, JsonObject> internalProps
     test('to test the property `internalProps`', () async {
       // TODO
     });

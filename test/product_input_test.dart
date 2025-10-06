@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ProductInput
 void main() {
-  final ProductInput? instance = /* ProductInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ProductInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ProductInput, () {
     // Product is active or not
@@ -48,7 +48,7 @@ void main() {
       // TODO
     });
 
-    // List<String> features
+    // BuiltList<String> features
     test('to test the property `features`', () async {
       // TODO
     });
@@ -59,17 +59,17 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> props
+    // BuiltMap<String, JsonObject> props
     test('to test the property `props`', () async {
       // TODO
     });
 
-    // Set<String> tags
+    // BuiltSet<String> tags
     test('to test the property `tags`', () async {
       // TODO
     });
 
-    // List<String> agentIds
+    // BuiltList<String> agentIds
     test('to test the property `agentIds`', () async {
       // TODO
     });

@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalAnalyticsModelInput
 void main() {
-  final GoalAnalyticsModelInput? instance = /* GoalAnalyticsModelInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalAnalyticsModelInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalAnalyticsModelInput, () {
-    // List<GoalCategoryResponseInput> goalsV1
+    // BuiltList<GoalCategoryResponseInput> goalsV1
     test('to test the property `goalsV1`', () async {
       // TODO
     });
@@ -17,7 +17,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> goals
+    // BuiltMap<String, JsonObject> goals
     test('to test the property `goals`', () async {
       // TODO
     });

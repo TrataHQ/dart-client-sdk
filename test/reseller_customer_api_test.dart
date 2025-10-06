@@ -56,7 +56,7 @@ void main() {
     //
     // List reseller customers with prices, users and credits
     //
-    //Future<List<OrgUsersPriceCredits>> listResellerCustomersV1({ String searchQuery, bool expandPrices, bool expandUsers, bool expandCredits, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<OrgUsersPriceCredits>> listResellerCustomersV1({ String searchQuery, bool expandPrices, bool expandUsers, bool expandCredits, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listResellerCustomersV1', () async {
       // TODO
     });

@@ -2,7 +2,6 @@
 .dart_tool/
 .packages
 build/
-pubspec.lock
 
 # IDEs
 .idea/
@@ -11,6 +10,3 @@ pubspec.lock
 *.ipr
 *.iws
 
-# Misc
-*.g.dart
-*.freezed.dart

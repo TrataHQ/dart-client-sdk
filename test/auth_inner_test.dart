@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AuthInner
 void main() {
-  final AuthInner? instance = /* AuthInner(...) */ null;
-  // TODO add properties to the entity
+  final instance = AuthInnerBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AuthInner, () {
     // The client ID for the OAuth app
@@ -43,7 +43,7 @@ void main() {
       // TODO
     });
 
-    // List<String> scopes
+    // BuiltList<String> scopes
     test('to test the property `scopes`', () async {
       // TODO
     });

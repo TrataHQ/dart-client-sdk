@@ -3,12 +3,12 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsAnalyticsMetricResponseDataPoint
 void main() {
-  final SparrModelsAnalyticsMetricResponseDataPoint? instance = /* SparrModelsAnalyticsMetricResponseDataPoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsAnalyticsMetricResponseDataPointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsAnalyticsMetricResponseDataPoint, () {
     // Timestamp of the data point
-    // DateTime timestamp
+    // Date timestamp
     test('to test the property `timestamp`', () async {
       // TODO
     });

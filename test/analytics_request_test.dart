@@ -3,34 +3,34 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AnalyticsRequest
 void main() {
-  final AnalyticsRequest? instance = /* AnalyticsRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = AnalyticsRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AnalyticsRequest, () {
     // Start date for the analytics range
-    // DateTime startDate
+    // Date startDate
     test('to test the property `startDate`', () async {
       // TODO
     });
 
     // End date for the analytics range
-    // DateTime endDate
+    // Date endDate
     test('to test the property `endDate`', () async {
       // TODO
     });
 
     // List of metrics to retrieve
-    // List<MetricRequest> metrics
+    // BuiltList<MetricRequest> metrics
     test('to test the property `metrics`', () async {
       // TODO
     });
 
-    // List<String> userIds
+    // BuiltList<String> userIds
     test('to test the property `userIds`', () async {
       // TODO
     });
 
-    // List<String> scenarioIds
+    // BuiltList<String> scenarioIds
     test('to test the property `scenarioIds`', () async {
       // TODO
     });

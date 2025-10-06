@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FeedbackCommentInput
 void main() {
-  final FeedbackCommentInput? instance = /* FeedbackCommentInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = FeedbackCommentInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FeedbackCommentInput, () {
     // The ID of the user who made the comment

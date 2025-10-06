@@ -103,6 +103,7 @@ Class | Method | HTTP request | Description
 [*ConversationsApi*](doc/ConversationsApi.md) | [**listConversationsV1**](doc/ConversationsApi.md#listconversationsv1) | **GET** /v1/conversations | List All Conversations
 [*ConversationsApi*](doc/ConversationsApi.md) | [**updateConversationV1**](doc/ConversationsApi.md#updateconversationv1) | **PUT** /v1/conversations/{conversation_id} | Update a Specific Conversation by ID
 [*DataPlaneApi*](doc/DataPlaneApi.md) | [**createConnection**](doc/DataPlaneApi.md#createconnection) | **POST** /v1/connections | Create Connection
+[*DataPlaneApi*](doc/DataPlaneApi.md) | [**generateLiveKitToken**](doc/DataPlaneApi.md#generatelivekittoken) | **POST** /v1/livekit/token | Generate LiveKit Token
 [*DataPlaneApi*](doc/DataPlaneApi.md) | [**getPlivoAudioStreamXml**](doc/DataPlaneApi.md#getplivoaudiostreamxml) | **GET** /v1/connections/{connection_id}/plivo-audio-stream-xml | Get Audio Stream XML For Plivo
 [*DataPlaneApi*](doc/DataPlaneApi.md) | [**listConnections**](doc/DataPlaneApi.md#listconnections) | **GET** /v1/connections | Listconnections
 [*FilesApi*](doc/FilesApi.md) | [**deleteFileV1**](doc/FilesApi.md#deletefilev1) | **DELETE** /v1/files | Delete Files
@@ -513,6 +514,7 @@ Class | Method | HTTP request | Description
  - [Language](doc/Language.md)
  - [LanguageAccentCombo](doc/LanguageAccentCombo.md)
  - [LiveFeedbackProps](doc/LiveFeedbackProps.md)
+ - [LiveKitTokenRequest](doc/LiveKitTokenRequest.md)
  - [LocationInner](doc/LocationInner.md)
  - [LongestMonologue](doc/LongestMonologue.md)
  - [MetricDataPoint](doc/MetricDataPoint.md)

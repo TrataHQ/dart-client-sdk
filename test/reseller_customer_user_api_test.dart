@@ -20,7 +20,7 @@ void main() {
     //
     // Get resellers customer users and invites by id
     //
-    //Future<List<User>> getResellerCustomerUserAndInvitesV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<User>> getResellerCustomerUserAndInvitesV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test getResellerCustomerUserAndInvitesV1', () async {
       // TODO
     });
@@ -38,7 +38,7 @@ void main() {
     //
     // List all invites for a customer organization
     //
-    //Future<List<GuestOutput>> listCustomerInvitesV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<GuestOutput>> listCustomerInvitesV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listCustomerInvitesV1', () async {
       // TODO
     });
@@ -47,7 +47,7 @@ void main() {
     //
     // List resellers customer users
     //
-    //Future<List<User>> listResellerCustomerUsersV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<User>> listResellerCustomerUsersV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listResellerCustomerUsersV1', () async {
       // TODO
     });

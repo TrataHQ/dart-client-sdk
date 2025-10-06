@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BodyCreateCustomerOrganizationV1
 void main() {
-  final BodyCreateCustomerOrganizationV1? instance = /* BodyCreateCustomerOrganizationV1(...) */ null;
-  // TODO add properties to the entity
+  final instance = BodyCreateCustomerOrganizationV1Builder();
+  // TODO add properties to the builder and call build()
 
   group(BodyCreateCustomerOrganizationV1, () {
     // OrganizationInput customerOrg

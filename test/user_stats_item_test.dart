@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserStatsItem
 void main() {
-  final UserStatsItem? instance = /* UserStatsItem(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserStatsItemBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserStatsItem, () {
     // int totalCalls

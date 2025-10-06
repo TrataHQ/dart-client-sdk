@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for File
 void main() {
-  final File? instance = /* File(...) */ null;
-  // TODO add properties to the entity
+  final instance = FileBuilder();
+  // TODO add properties to the builder and call build()
 
   group(File, () {
     // The original name of the uploaded file

@@ -20,7 +20,7 @@ void main() {
     //
     // Get all courses that have been assigned to a specific customer
     //
-    //Future<List<CourseWithAssignmentStatus>> getAssignedCoursesByCustomerV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<CourseWithAssignmentStatus>> getAssignedCoursesByCustomerV1(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test getAssignedCoursesByCustomerV1', () async {
       // TODO
     });
@@ -29,7 +29,7 @@ void main() {
     //
     // Get all customers with their course assignment status
     //
-    //Future<List<OrgWithCourseAssignment>> getCustomersByAssignedCourseV1(String courseId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<OrgWithCourseAssignment>> getCustomersByAssignedCourseV1(String courseId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test getCustomersByAssignedCourseV1', () async {
       // TODO
     });

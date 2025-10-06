@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BatchMetricsResponseInput
 void main() {
-  final BatchMetricsResponseInput? instance = /* BatchMetricsResponseInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = BatchMetricsResponseInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(BatchMetricsResponseInput, () {
-    // List<MetricsResponseInput> responses
+    // BuiltList<MetricsResponseInput> responses
     test('to test the property `responses`', () async {
       // TODO
     });

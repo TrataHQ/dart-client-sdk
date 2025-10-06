@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Credentials
 void main() {
-  final Credentials? instance = /* Credentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = CredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Credentials, () {
     // The API key for the app

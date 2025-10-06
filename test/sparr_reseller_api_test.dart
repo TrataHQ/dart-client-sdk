@@ -38,7 +38,7 @@ void main() {
     //
     // Create a new persona
     //
-    //Future<Persona> createPersonaResellerV1(PersonaCore personaCore) async
+    //Future<PersonaOutput> createPersonaResellerV1(PersonaCore personaCore) async
     test('test createPersonaResellerV1', () async {
       // TODO
     });
@@ -155,7 +155,7 @@ void main() {
     //
     // Get a specific persona by ID that is either directly owned or available through reseller course assignments
     //
-    //Future<Persona> getPersonaResellerV1(String personaId) async
+    //Future<PersonaOutput> getPersonaResellerV1(String personaId) async
     test('test getPersonaResellerV1', () async {
       // TODO
     });
@@ -182,7 +182,7 @@ void main() {
     //
     // Import a persona from LinkedIn URL
     //
-    //Future<Persona> importLinkedinPersonaResellerV1(String linkedinUrl) async
+    //Future<PersonaOutput> importLinkedinPersonaResellerV1(String linkedinUrl) async
     test('test importLinkedinPersonaResellerV1', () async {
       // TODO
     });
@@ -191,7 +191,7 @@ void main() {
     //
     // Get all courses including reseller assignments
     //
-    //Future<List<CourseResponse>> listCoursesResellerV1({ int skip, int limit, String status }) async
+    //Future<BuiltList<CourseResponse>> listCoursesResellerV1({ int skip, int limit, String status }) async
     test('test listCoursesResellerV1', () async {
       // TODO
     });
@@ -200,7 +200,7 @@ void main() {
     //
     // Get all evaluator that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Evaluator>> listEvaluatorResellerV1({ int skip, int limit }) async
+    //Future<BuiltList<Evaluator>> listEvaluatorResellerV1({ int skip, int limit }) async
     test('test listEvaluatorResellerV1', () async {
       // TODO
     });
@@ -209,7 +209,7 @@ void main() {
     //
     // Get all goals that are either directly owned or available through reseller course assignments
     //
-    //Future<List<SparrDbModelsGoal>> listGoalsResellerV1({ int skip, int limit }) async
+    //Future<BuiltList<SparrDbModelsGoal>> listGoalsResellerV1({ int skip, int limit }) async
     test('test listGoalsResellerV1', () async {
       // TODO
     });
@@ -218,7 +218,7 @@ void main() {
     //
     // Get all personas that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Persona>> listPersonasResellerV1({ int skip, int limit, String tags }) async
+    //Future<BuiltList<PersonaOutput>> listPersonasResellerV1({ int skip, int limit, String tags }) async
     test('test listPersonasResellerV1', () async {
       // TODO
     });
@@ -227,7 +227,7 @@ void main() {
     //
     // Get all scenarios that are either directly owned or available through reseller course assignments
     //
-    //Future<List<ScenarioResponse>> listScenariosResellerV1({ int skip, int limit, String tags }) async
+    //Future<BuiltList<ScenarioResponse>> listScenariosResellerV1({ int skip, int limit, String tags }) async
     test('test listScenariosResellerV1', () async {
       // TODO
     });
@@ -236,7 +236,7 @@ void main() {
     //
     // Get all trackers that are either directly owned or available through reseller course assignments
     //
-    //Future<List<Tracker>> listTrackerResellerV1({ int skip, int limit }) async
+    //Future<BuiltList<Tracker>> listTrackerResellerV1({ int skip, int limit }) async
     test('test listTrackerResellerV1', () async {
       // TODO
     });
@@ -308,7 +308,7 @@ void main() {
     //
     // Update a persona
     //
-    //Future<Persona> updatePersonaResellerV1(String personaId, PersonaCore personaCore) async
+    //Future<PersonaOutput> updatePersonaResellerV1(String personaId, PersonaCore personaCore) async
     test('test updatePersonaResellerV1', () async {
       // TODO
     });

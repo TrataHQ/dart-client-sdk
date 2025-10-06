@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationEvaluationData
 void main() {
-  final ConversationEvaluationData? instance = /* ConversationEvaluationData(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationEvaluationDataBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationEvaluationData, () {
     // Name of the evaluation metric

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Mission
 void main() {
-  final Mission? instance = /* Mission(...) */ null;
-  // TODO add properties to the entity
+  final instance = MissionBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Mission, () {
     // String greeting
@@ -22,7 +22,7 @@ void main() {
       // TODO
     });
 
-    // List<Sequence> sequence
+    // BuiltList<Sequence> sequence
     test('to test the property `sequence`', () async {
       // TODO
     });

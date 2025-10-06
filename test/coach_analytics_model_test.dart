@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for CoachAnalyticsModel
 void main() {
-  final CoachAnalyticsModel? instance = /* CoachAnalyticsModel(...) */ null;
-  // TODO add properties to the entity
+  final instance = CoachAnalyticsModelBuilder();
+  // TODO add properties to the builder and call build()
 
   group(CoachAnalyticsModel, () {
-    // List<String> coachingPoints
+    // BuiltList<String> coachingPoints
     test('to test the property `coachingPoints`', () async {
       // TODO
     });

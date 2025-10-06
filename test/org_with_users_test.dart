@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OrgWithUsers
 void main() {
-  final OrgWithUsers? instance = /* OrgWithUsers(...) */ null;
-  // TODO add properties to the entity
+  final instance = OrgWithUsersBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OrgWithUsers, () {
     // OrganizationOutput organization
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<User> users
+    // BuiltList<User> users
     test('to test the property `users`', () async {
       // TODO
     });

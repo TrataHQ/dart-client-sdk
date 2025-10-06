@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowStepOutput
 void main() {
-  final WorkflowStepOutput? instance = /* WorkflowStepOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowStepOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowStepOutput, () {
     // NextStepResolver nextStepResolver

@@ -23,7 +23,7 @@ void main() {
 
     // Get Connections By App Id
     //
-    //Future<List<AgenticWorkflowDbModelsConnection>> getConnectionsByAppIdV1WorkflowsAppsAppIdVersionsVersionConnectionsGet(String appId, String version) async
+    //Future<BuiltList<AgenticWorkflowDbModelsConnection>> getConnectionsByAppIdV1WorkflowsAppsAppIdVersionsVersionConnectionsGet(String appId, String version) async
     test('test getConnectionsByAppIdV1WorkflowsAppsAppIdVersionsVersionConnectionsGet', () async {
       // TODO
     });
@@ -37,7 +37,7 @@ void main() {
 
     // Read Apps
     //
-    //Future<List<AppResponse>> readAppsV1WorkflowsAppsGet({ int skip, int limit }) async
+    //Future<BuiltList<AppResponse>> readAppsV1WorkflowsAppsGet({ int skip, int limit }) async
     test('test readAppsV1WorkflowsAppsGet', () async {
       // TODO
     });

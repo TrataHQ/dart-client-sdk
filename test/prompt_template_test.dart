@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for PromptTemplate
 void main() {
-  final PromptTemplate? instance = /* PromptTemplate(...) */ null;
-  // TODO add properties to the entity
+  final instance = PromptTemplateBuilder();
+  // TODO add properties to the builder and call build()
 
   group(PromptTemplate, () {
     // String prompt
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<Sequence> sequences
+    // BuiltList<Sequence> sequences
     test('to test the property `sequences`', () async {
       // TODO
     });

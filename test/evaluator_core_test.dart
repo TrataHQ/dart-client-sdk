@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for EvaluatorCore
 void main() {
-  final EvaluatorCore? instance = /* EvaluatorCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = EvaluatorCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(EvaluatorCore, () {
     // The name of the evaluator
@@ -29,7 +29,7 @@ void main() {
       // TODO
     });
 
-    // List<String> generatorSource
+    // BuiltList<String> generatorSource
     test('to test the property `generatorSource`', () async {
       // TODO
     });

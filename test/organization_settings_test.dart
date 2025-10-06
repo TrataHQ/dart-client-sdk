@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for OrganizationSettings
 void main() {
-  final OrganizationSettings? instance = /* OrganizationSettings(...) */ null;
-  // TODO add properties to the entity
+  final instance = OrganizationSettingsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(OrganizationSettings, () {
     // String name

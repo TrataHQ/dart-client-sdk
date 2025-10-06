@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserRecentActivity
 void main() {
-  final UserRecentActivity? instance = /* UserRecentActivity(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserRecentActivityBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserRecentActivity, () {
     // DateTime date

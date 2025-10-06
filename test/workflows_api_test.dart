@@ -30,7 +30,7 @@ void main() {
 
     // Read Workflows
     //
-    //Future<List<Workflow>> readWorkflowsV1WorkflowsGet({ int skip, int limit, AgenticWorkflowAdkModelsWorkflowAppEnum app }) async
+    //Future<BuiltList<Workflow>> readWorkflowsV1WorkflowsGet({ int skip, int limit, AgenticWorkflowAdkModelsWorkflowAppEnum app }) async
     test('test readWorkflowsV1WorkflowsGet', () async {
       // TODO
     });

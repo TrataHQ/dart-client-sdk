@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UploadFileResponse
 void main() {
-  final UploadFileResponse? instance = /* UploadFileResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = UploadFileResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UploadFileResponse, () {
     // String message

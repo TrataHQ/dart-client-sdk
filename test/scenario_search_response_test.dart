@@ -3,11 +3,11 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ScenarioSearchResponse
 void main() {
-  final ScenarioSearchResponse? instance = /* ScenarioSearchResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = ScenarioSearchResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ScenarioSearchResponse, () {
-    // List<Scenario> items
+    // BuiltList<ScenarioOutput> items
     test('to test the property `items`', () async {
       // TODO
     });

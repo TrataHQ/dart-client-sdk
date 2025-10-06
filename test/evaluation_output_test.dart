@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for EvaluationOutput
 void main() {
-  final EvaluationOutput? instance = /* EvaluationOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = EvaluationOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(EvaluationOutput, () {
     // String evaluationResult

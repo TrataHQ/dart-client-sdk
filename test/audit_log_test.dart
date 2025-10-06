@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AuditLog
 void main() {
-  final AuditLog? instance = /* AuditLog(...) */ null;
-  // TODO add properties to the entity
+  final instance = AuditLogBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AuditLog, () {
     // String id

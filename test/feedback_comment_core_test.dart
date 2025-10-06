@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FeedbackCommentCore
 void main() {
-  final FeedbackCommentCore? instance = /* FeedbackCommentCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = FeedbackCommentCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FeedbackCommentCore, () {
     // The ID of the feedback
@@ -13,7 +13,7 @@ void main() {
       // TODO
     });
 
-    // List<FeedbackCommentThreadInput> comments
+    // BuiltList<FeedbackCommentThreadInput> comments
     test('to test the property `comments`', () async {
       // TODO
     });

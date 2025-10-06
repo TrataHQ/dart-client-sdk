@@ -11,7 +11,7 @@ void main() {
     //
     // Returns all sub workflows which can be invoked for a given workflow step
     //
-    //Future<List<Workflow>> getSubWorkflowsV1WorkflowsStepsSubWorkflowsPost(WorkflowStepInput workflowStepInput) async
+    //Future<BuiltList<Workflow>> getSubWorkflowsV1WorkflowsStepsSubWorkflowsPost(WorkflowStepInput workflowStepInput) async
     test('test getSubWorkflowsV1WorkflowsStepsSubWorkflowsPost', () async {
       // TODO
     });

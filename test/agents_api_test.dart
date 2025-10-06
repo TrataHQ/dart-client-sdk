@@ -38,7 +38,7 @@ void main() {
     //
     // List All AI Agents
     //
-    //Future<List<AIAgentOutput>> listAIAgentsV1({ AppEnumInput app, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<AIAgentOutput>> listAIAgentsV1({ AppEnumInput app, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listAIAgentsV1', () async {
       // TODO
     });

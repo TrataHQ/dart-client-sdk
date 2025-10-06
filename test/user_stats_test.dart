@@ -3,16 +3,16 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserStats
 void main() {
-  final UserStats? instance = /* UserStats(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserStatsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserStats, () {
-    // Map<String, UserStatsItem> sparrStats
+    // BuiltMap<String, UserStatsItem> sparrStats
     test('to test the property `sparrStats`', () async {
       // TODO
     });
 
-    // List<UserRecentActivity> recentActivity
+    // BuiltList<UserRecentActivity> recentActivity
     test('to test the property `recentActivity`', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationEvaluation
 void main() {
-  final ConversationEvaluation? instance = /* ConversationEvaluation(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationEvaluationBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationEvaluation, () {
     // String aiEvaluationSummary
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<ConversationEvaluationData> aiEvaluations
+    // BuiltList<ConversationEvaluationData> aiEvaluations
     test('to test the property `aiEvaluations`', () async {
       // TODO
     });
@@ -32,7 +32,7 @@ void main() {
       // TODO
     });
 
-    // List<ConversationEvaluationData> humanEvaluations
+    // BuiltList<ConversationEvaluationData> humanEvaluations
     test('to test the property `humanEvaluations`', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ChangeAssignmentRequest
 void main() {
-  final ChangeAssignmentRequest? instance = /* ChangeAssignmentRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = ChangeAssignmentRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ChangeAssignmentRequest, () {
     // ChangeAssignmentOperation operation

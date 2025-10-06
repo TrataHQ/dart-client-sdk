@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GenerateFeedbackRequest
 void main() {
-  final GenerateFeedbackRequest? instance = /* GenerateFeedbackRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = GenerateFeedbackRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GenerateFeedbackRequest, () {
     // CallRecording callRecording

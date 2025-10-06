@@ -3,21 +3,21 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalCategoryResponseOutput
 void main() {
-  final GoalCategoryResponseOutput? instance = /* GoalCategoryResponseOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalCategoryResponseOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalCategoryResponseOutput, () {
-    // List<GoalEvaluationResultOutput> skillsGoals
+    // BuiltList<GoalEvaluationResultOutput> skillsGoals
     test('to test the property `skillsGoals`', () async {
       // TODO
     });
 
-    // List<GoalEvaluationResultOutput> processGoals
+    // BuiltList<GoalEvaluationResultOutput> processGoals
     test('to test the property `processGoals`', () async {
       // TODO
     });
 
-    // List<GoalEvaluationResultOutput> communicationGoals
+    // BuiltList<GoalEvaluationResultOutput> communicationGoals
     test('to test the property `communicationGoals`', () async {
       // TODO
     });

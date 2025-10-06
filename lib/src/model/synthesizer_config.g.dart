@@ -1,0 +1,152 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'synthesizer_config.dart';
+
+// **************************************************************************
+// BuiltValueGenerator
+// **************************************************************************
+
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig
+    _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket =
+    const SynthesizerConfig._(
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket');
+const SynthesizerConfig _$unknownDefaultOpenApi =
+    const SynthesizerConfig._('unknownDefaultOpenApi');
+
+SynthesizerConfig _$valueOf(String name) {
+  switch (name) {
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket;
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket;
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket;
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket;
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket;
+    case 'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket':
+      return _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket;
+    case 'unknownDefaultOpenApi':
+      return _$unknownDefaultOpenApi;
+    default:
+      return _$unknownDefaultOpenApi;
+  }
+}
+
+final BuiltSet<SynthesizerConfig> _$values =
+    BuiltSet<SynthesizerConfig>(const <SynthesizerConfig>[
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket,
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket,
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket,
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket,
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket,
+  _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket,
+  _$unknownDefaultOpenApi,
+]);
+
+class _$SynthesizerConfigMeta {
+  const _$SynthesizerConfigMeta();
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig
+      get leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket =>
+          _$leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket;
+  SynthesizerConfig get unknownDefaultOpenApi => _$unknownDefaultOpenApi;
+  SynthesizerConfig valueOf(String name) => _$valueOf(name);
+  BuiltSet<SynthesizerConfig> get values => _$values;
+}
+
+abstract class _$SynthesizerConfigMixin {
+  // ignore: non_constant_identifier_names
+  _$SynthesizerConfigMeta get SynthesizerConfig =>
+      const _$SynthesizerConfigMeta();
+}
+
+Serializer<SynthesizerConfig> _$synthesizerConfigSerializer =
+    _$SynthesizerConfigSerializer();
+
+class _$SynthesizerConfigSerializer
+    implements PrimitiveSerializer<SynthesizerConfig> {
+  static const Map<String, Object> _toWire = const <String, Object>{
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{},\"ModelName\":\"aura\",\"ModelProvider\":\"Deepgram\"}',
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{},\"ModelName\":\"tts-1\",\"ModelProvider\":\"OpenAI\"}',
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{},\"ModelName\":\"\",\"ModelProvider\":\"OpenVoice\"}',
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"\",\"ModelProvider\":\"Elevenlabs\"}',
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"sonic-english\",\"ModelProvider\":\"Cartesia\"}',
+    'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket':
+        '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"mist\",\"ModelProvider\":\"Rime\"}',
+    'unknownDefaultOpenApi': 'unknown_default_open_api',
+  };
+  static const Map<Object, String> _fromWire = const <Object, String>{
+    '{\"CustomProps\":{},\"ModelName\":\"aura\",\"ModelProvider\":\"Deepgram\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteAuraDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteDeepgramDoubleQuoteRightCurlyBracket',
+    '{\"CustomProps\":{},\"ModelName\":\"tts-1\",\"ModelProvider\":\"OpenAI\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteTts1DoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenAIDoubleQuoteRightCurlyBracket',
+    '{\"CustomProps\":{},\"ModelName\":\"\",\"ModelProvider\":\"OpenVoice\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteOpenVoiceDoubleQuoteRightCurlyBracket',
+    '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"\",\"ModelProvider\":\"Elevenlabs\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteElevenlabsDoubleQuoteRightCurlyBracket',
+    '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"sonic-english\",\"ModelProvider\":\"Cartesia\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteSonicEnglishDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteCartesiaDoubleQuoteRightCurlyBracket',
+    '{\"CustomProps\":{\"can_stream_input\":true},\"ModelName\":\"mist\",\"ModelProvider\":\"Rime\"}':
+        'leftCurlyBracketDoubleQuoteCustomPropsDoubleQuoteColonLeftCurlyBracketDoubleQuoteCanStreamInputDoubleQuoteColonTrueRightCurlyBracketCommaDoubleQuoteModelNameDoubleQuoteColonDoubleQuoteMistDoubleQuoteCommaDoubleQuoteModelProviderDoubleQuoteColonDoubleQuoteRimeDoubleQuoteRightCurlyBracket',
+    'unknown_default_open_api': 'unknownDefaultOpenApi',
+  };
+
+  @override
+  final Iterable<Type> types = const <Type>[SynthesizerConfig];
+  @override
+  final String wireName = 'SynthesizerConfig';
+
+  @override
+  Object serialize(Serializers serializers, SynthesizerConfig object,
+          {FullType specifiedType = FullType.unspecified}) =>
+      _toWire[object.name] ?? object.name;
+
+  @override
+  SynthesizerConfig deserialize(Serializers serializers, Object serialized,
+          {FullType specifiedType = FullType.unspecified}) =>
+      SynthesizerConfig.valueOf(
+          _fromWire[serialized] ?? (serialized is String ? serialized : ''));
+}
+
+// ignore_for_file: deprecated_member_use_from_same_package,type=lint

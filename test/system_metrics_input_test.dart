@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SystemMetricsInput
 void main() {
-  final SystemMetricsInput? instance = /* SystemMetricsInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = SystemMetricsInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SystemMetricsInput, () {
     // String averageSentiment
@@ -27,7 +27,7 @@ void main() {
       // TODO
     });
 
-    // List<SparrDialogLineWithSentiment> dialogLinesSentiment
+    // BuiltList<SparrDialogLineWithSentiment> dialogLinesSentiment
     test('to test the property `dialogLinesSentiment`', () async {
       // TODO
     });
@@ -37,7 +37,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, SystemMetricsInput> allSpeakersMetrics
+    // BuiltMap<String, SystemMetricsInput> allSpeakersMetrics
     test('to test the property `allSpeakersMetrics`', () async {
       // TODO
     });

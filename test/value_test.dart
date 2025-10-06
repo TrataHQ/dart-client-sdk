@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Value
 void main() {
-  final Value? instance = /* Value(...) */ null;
-  // TODO add properties to the entity
+  final instance = ValueBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Value, () {
   });

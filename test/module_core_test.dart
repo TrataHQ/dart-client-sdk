@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ModuleCore
 void main() {
-  final ModuleCore? instance = /* ModuleCore(...) */ null;
-  // TODO add properties to the entity
+  final instance = ModuleCoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ModuleCore, () {
     // The name of the module
@@ -53,7 +53,7 @@ void main() {
       // TODO
     });
 
-    // List<String> tags
+    // BuiltList<String> tags
     test('to test the property `tags`', () async {
       // TODO
     });

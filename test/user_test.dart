@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for User
 void main() {
-  final User? instance = /* User(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserBuilder();
+  // TODO add properties to the builder and call build()
 
   group(User, () {
     // String status

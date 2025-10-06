@@ -38,7 +38,7 @@ void main() {
     //
     // List All Agents Linked to a Specific Product
     //
-    //Future<List<AIAgentOutput>> listAgentsOfProductV1(String productId) async
+    //Future<BuiltList<AIAgentOutput>> listAgentsOfProductV1(String productId) async
     test('test listAgentsOfProductV1', () async {
       // TODO
     });
@@ -47,7 +47,7 @@ void main() {
     //
     // List All Products
     //
-    //Future<List<ProductOutput>> listProductsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore, String tags, String productIds }) async
+    //Future<BuiltList<ProductOutput>> listProductsV1({ String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore, String tags, String productIds }) async
     test('test listProductsV1', () async {
       // TODO
     });

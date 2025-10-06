@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConnectionOutput
 void main() {
-  final ConnectionOutput? instance = /* ConnectionOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConnectionOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConnectionOutput, () {
     // String id
@@ -27,7 +27,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> sourceProps
+    // BuiltMap<String, JsonObject> sourceProps
     test('to test the property `sourceProps`', () async {
       // TODO
     });

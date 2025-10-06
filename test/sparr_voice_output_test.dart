@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrVoiceOutput
 void main() {
-  final SparrVoiceOutput? instance = /* SparrVoiceOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrVoiceOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrVoiceOutput, () {
     // SparrLanguageAccentCombo languageAccent

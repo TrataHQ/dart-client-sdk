@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ApiKeyAuth
 void main() {
-  final ApiKeyAuth? instance = /* ApiKeyAuth(...) */ null;
-  // TODO add properties to the entity
+  final instance = ApiKeyAuthBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ApiKeyAuth, () {
     // The type of authentication

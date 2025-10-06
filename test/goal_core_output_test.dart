@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalCoreOutput
 void main() {
-  final GoalCoreOutput? instance = /* GoalCoreOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalCoreOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalCoreOutput, () {
     // The name of the goals collection
@@ -19,17 +19,17 @@ void main() {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> processGoals
+    // BuiltList<SparrModelsScenarioGoal> processGoals
     test('to test the property `processGoals`', () async {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> skillsGoals
+    // BuiltList<SparrModelsScenarioGoal> skillsGoals
     test('to test the property `skillsGoals`', () async {
       // TODO
     });
 
-    // List<SparrModelsScenarioGoal> communicationGoals
+    // BuiltList<SparrModelsScenarioGoal> communicationGoals
     test('to test the property `communicationGoals`', () async {
       // TODO
     });

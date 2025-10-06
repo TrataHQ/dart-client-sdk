@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsAnalyticsConversationAnalyticsModel
 void main() {
-  final SparrModelsAnalyticsConversationAnalyticsModel? instance = /* SparrModelsAnalyticsConversationAnalyticsModel(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsAnalyticsConversationAnalyticsModelBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsAnalyticsConversationAnalyticsModel, () {
     // String evaluationSummary
@@ -12,17 +12,17 @@ void main() {
       // TODO
     });
 
-    // List<String> topInsights
+    // BuiltList<String> topInsights
     test('to test the property `topInsights`', () async {
       // TODO
     });
 
-    // List<String> whatWentWell
+    // BuiltList<String> whatWentWell
     test('to test the property `whatWentWell`', () async {
       // TODO
     });
 
-    // List<String> whatCanBeImproved
+    // BuiltList<String> whatCanBeImproved
     test('to test the property `whatCanBeImproved`', () async {
       // TODO
     });

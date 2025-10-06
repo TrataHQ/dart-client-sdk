@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TrackerAnalyticsModel
 void main() {
-  final TrackerAnalyticsModel? instance = /* TrackerAnalyticsModel(...) */ null;
-  // TODO add properties to the entity
+  final instance = TrackerAnalyticsModelBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TrackerAnalyticsModel, () {
     // Name of the tracker
@@ -19,7 +19,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, int> keywordsUsed
+    // BuiltMap<String, int> keywordsUsed
     test('to test the property `keywordsUsed`', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowExecution
 void main() {
-  final WorkflowExecution? instance = /* WorkflowExecution(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowExecutionBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowExecution, () {
     // The name of the workflow
@@ -42,13 +42,13 @@ void main() {
     });
 
     // The activity info of the workflow execution
-    // List<WorkflowActivityInfo> activityInfo
+    // BuiltList<WorkflowActivityInfo> activityInfo
     test('to test the property `activityInfo`', () async {
       // TODO
     });
 
     // The final result of the workflow execution
-    // Map<String, Object> result
+    // BuiltMap<String, JsonObject> result
     test('to test the property `result`', () async {
       // TODO
     });

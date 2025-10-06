@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Comment
 void main() {
-  final Comment? instance = /* Comment(...) */ null;
-  // TODO add properties to the entity
+  final instance = CommentBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Comment, () {
     // Notes or comments to record

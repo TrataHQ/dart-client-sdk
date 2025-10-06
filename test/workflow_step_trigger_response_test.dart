@@ -3,16 +3,16 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowStepTriggerResponse
 void main() {
-  final WorkflowStepTriggerResponse? instance = /* WorkflowStepTriggerResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowStepTriggerResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowStepTriggerResponse, () {
-    // Map<String, Object> input
+    // BuiltMap<String, JsonObject> input
     test('to test the property `input`', () async {
       // TODO
     });
 
-    // Map<String, Object> response
+    // BuiltMap<String, JsonObject> response
     test('to test the property `response`', () async {
       // TODO
     });

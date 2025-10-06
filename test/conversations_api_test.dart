@@ -47,7 +47,7 @@ void main() {
     //
     // List All Conversations
     //
-    //Future<List<ConversationOutput>> listConversationsV1({ AppEnumInput app, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<ConversationOutput>> listConversationsV1({ AppEnumInput app, String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test listConversationsV1', () async {
       // TODO
     });

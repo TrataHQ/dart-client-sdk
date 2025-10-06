@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for UserCourseAssignment
 void main() {
-  final UserCourseAssignment? instance = /* UserCourseAssignment(...) */ null;
-  // TODO add properties to the entity
+  final instance = UserCourseAssignmentBuilder();
+  // TODO add properties to the builder and call build()
 
   group(UserCourseAssignment, () {
     // The ID of the user who is taking the course

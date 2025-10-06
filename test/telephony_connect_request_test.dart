@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TelephonyConnectRequest
 void main() {
-  final TelephonyConnectRequest? instance = /* TelephonyConnectRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = TelephonyConnectRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TelephonyConnectRequest, () {
     // OAuth authorization code from the provider

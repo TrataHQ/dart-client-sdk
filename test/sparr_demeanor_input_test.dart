@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrDemeanorInput
 void main() {
-  final SparrDemeanorInput? instance = /* SparrDemeanorInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrDemeanorInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrDemeanorInput, () {
     // SparrPersonaAttributesAndTraits personaTraits

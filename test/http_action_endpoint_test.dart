@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for HttpActionEndpoint
 void main() {
-  final HttpActionEndpoint? instance = /* HttpActionEndpoint(...) */ null;
-  // TODO add properties to the entity
+  final instance = HttpActionEndpointBuilder();
+  // TODO add properties to the builder and call build()
 
   group(HttpActionEndpoint, () {
     // Action endpoint URL
@@ -19,12 +19,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> headers
+    // BuiltMap<String, JsonObject> headers
     test('to test the property `headers`', () async {
       // TODO
     });
 
-    // Map<String, Object> payload
+    // BuiltMap<String, JsonObject> payload
     test('to test the property `payload`', () async {
       // TODO
     });

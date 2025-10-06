@@ -10,6 +10,7 @@ All URIs are relative to *https://api.trata.ai*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**createConnection**](DataPlaneApi.md#createconnection) | **POST** /v1/connections | Create Connection
+[**generateLiveKitToken**](DataPlaneApi.md#generatelivekittoken) | **POST** /v1/livekit/token | Generate LiveKit Token
 [**getPlivoAudioStreamXml**](DataPlaneApi.md#getplivoaudiostreamxml) | **GET** /v1/connections/{connection_id}/plivo-audio-stream-xml | Get Audio Stream XML For Plivo
 [**listConnections**](DataPlaneApi.md#listconnections) | **GET** /v1/connections | Listconnections
 
@@ -49,6 +50,49 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**ConnectionOutput**](ConnectionOutput.md)
+
+### Authorization
+
+[HTTPBearer](../README.md#HTTPBearer)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **generateLiveKitToken**
+> JsonObject generateLiveKitToken(liveKitTokenRequest)
+
+Generate LiveKit Token
+
+Generate LiveKit participant token for existing connection
+
+### Example
+```dart
+import 'package:trata_dart_client_sdk/api.dart';
+
+final api = TrataDartClientSdk().getDataPlaneApi();
+final LiveKitTokenRequest liveKitTokenRequest = ; // LiveKitTokenRequest | 
+
+try {
+    final response = api.generateLiveKitToken(liveKitTokenRequest);
+    print(response);
+} catch on DioException (e) {
+    print('Exception when calling DataPlaneApi->generateLiveKitToken: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **liveKitTokenRequest** | [**LiveKitTokenRequest**](LiveKitTokenRequest.md)|  | 
+
+### Return type
+
+[**JsonObject**](JsonObject.md)
 
 ### Authorization
 

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ProductWithAgents
 void main() {
-  final ProductWithAgents? instance = /* ProductWithAgents(...) */ null;
-  // TODO add properties to the entity
+  final instance = ProductWithAgentsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ProductWithAgents, () {
     // ProductOutput product
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<AgentsInner> agents
+    // BuiltList<AgentsInner> agents
     test('to test the property `agents`', () async {
       // TODO
     });

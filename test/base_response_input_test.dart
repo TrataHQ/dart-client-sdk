@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BaseResponseInput
 void main() {
-  final BaseResponseInput? instance = /* BaseResponseInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = BaseResponseInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(BaseResponseInput, () {
     // Address line 1

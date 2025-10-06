@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AgenticWorkflowDbModelsConnection
 void main() {
-  final AgenticWorkflowDbModelsConnection? instance = /* AgenticWorkflowDbModelsConnection(...) */ null;
-  // TODO add properties to the entity
+  final instance = AgenticWorkflowDbModelsConnectionBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AgenticWorkflowDbModelsConnection, () {
     // Credentials credentials
@@ -65,7 +65,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> connectionMetaData
+    // BuiltMap<String, JsonObject> connectionMetaData
     test('to test the property `connectionMetaData`', () async {
       // TODO
     });

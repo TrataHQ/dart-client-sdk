@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for GoalEvaluationResultInput
 void main() {
-  final GoalEvaluationResultInput? instance = /* GoalEvaluationResultInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = GoalEvaluationResultInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(GoalEvaluationResultInput, () {
     // Name of the goal
@@ -33,7 +33,7 @@ void main() {
       // TODO
     });
 
-    // List<String> evidence
+    // BuiltList<String> evidence
     test('to test the property `evidence`', () async {
       // TODO
     });

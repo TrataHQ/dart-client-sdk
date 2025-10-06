@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationAnalyticsModelInput
 void main() {
-  final ConversationAnalyticsModelInput? instance = /* ConversationAnalyticsModelInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationAnalyticsModelInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationAnalyticsModelInput, () {
     // String summary
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<String> actionItems
+    // BuiltList<String> actionItems
     test('to test the property `actionItems`', () async {
       // TODO
     });

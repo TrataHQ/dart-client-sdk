@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrWorkDetails
 void main() {
-  final SparrWorkDetails? instance = /* SparrWorkDetails(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrWorkDetailsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrWorkDetails, () {
     // String companyName

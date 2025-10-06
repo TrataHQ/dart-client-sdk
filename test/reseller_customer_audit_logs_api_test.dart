@@ -9,7 +9,7 @@ void main() {
   group(ResellerCustomerAuditLogsApi, () {
     // Get Reseller Customer Audit Logs
     //
-    //Future<List<AuditLog>> getResellerCustomerAuditLogsV1ResellersCustomersCustomerOrgIdAuditLogsGet(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
+    //Future<BuiltList<AuditLog>> getResellerCustomerAuditLogsV1ResellersCustomersCustomerOrgIdAuditLogsGet(String customerOrgId, { String searchBy, String searchValue, String status, String sortBy, SortOrder sortOrder, int skip, int limit, DateTime updatedAfter, DateTime updatedBefore }) async
     test('test getResellerCustomerAuditLogsV1ResellersCustomersCustomerOrgIdAuditLogsGet', () async {
       // TODO
     });

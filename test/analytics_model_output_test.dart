@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for AnalyticsModelOutput
 void main() {
-  final AnalyticsModelOutput? instance = /* AnalyticsModelOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = AnalyticsModelOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(AnalyticsModelOutput, () {
     // SparrModelsAnalyticsConversationAnalyticsModel conversationAnalytics
@@ -27,12 +27,12 @@ void main() {
       // TODO
     });
 
-    // Map<String, AnalyticsModelInputWeightedScoresValue> weightedScores
+    // BuiltMap<String, AnalyticsModelInputWeightedScoresValue> weightedScores
     test('to test the property `weightedScores`', () async {
       // TODO
     });
 
-    // List<TrackerAnalyticsModel> trackerAnalytics
+    // BuiltList<TrackerAnalyticsModel> trackerAnalytics
     test('to test the property `trackerAnalytics`', () async {
       // TODO
     });

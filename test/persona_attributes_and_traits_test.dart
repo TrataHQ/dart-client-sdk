@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for PersonaAttributesAndTraits
 void main() {
-  final PersonaAttributesAndTraits? instance = /* PersonaAttributesAndTraits(...) */ null;
-  // TODO add properties to the entity
+  final instance = PersonaAttributesAndTraitsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(PersonaAttributesAndTraits, () {
     // PatienceLevel patienceLevel

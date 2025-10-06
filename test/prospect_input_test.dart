@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ProspectInput
 void main() {
-  final ProspectInput? instance = /* ProspectInput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ProspectInputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ProspectInput, () {
     // ProspectStatus status
@@ -27,12 +27,12 @@ void main() {
       // TODO
     });
 
-    // List<ExternalReference> externalReference
+    // BuiltList<ExternalReference> externalReference
     test('to test the property `externalReference`', () async {
       // TODO
     });
 
-    // Map<String, Object> prospectProps
+    // BuiltMap<String, JsonObject> prospectProps
     test('to test the property `prospectProps`', () async {
       // TODO
     });

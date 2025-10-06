@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BasicAuthCredentials
 void main() {
-  final BasicAuthCredentials? instance = /* BasicAuthCredentials(...) */ null;
-  // TODO add properties to the entity
+  final instance = BasicAuthCredentialsBuilder();
+  // TODO add properties to the builder and call build()
 
   group(BasicAuthCredentials, () {
     // The username for the app

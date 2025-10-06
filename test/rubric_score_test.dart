@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for RubricScore
 void main() {
-  final RubricScore? instance = /* RubricScore(...) */ null;
-  // TODO add properties to the entity
+  final instance = RubricScoreBuilder();
+  // TODO add properties to the builder and call build()
 
   group(RubricScore, () {
     // RubricLevel level
@@ -25,7 +25,7 @@ void main() {
     });
 
     // Cite the exact user dialogue(s) that support your assessment. Explain briefly how these align with the evaluation criteria. If there are improvement opportunities that can help meet the goals more effectively, include a concise coaching tip. Keep the explanation focused and to the point.
-    // List<String> evidence
+    // BuiltList<String> evidence
     test('to test the property `evidence`', () async {
       // TODO
     });

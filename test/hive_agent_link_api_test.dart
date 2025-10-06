@@ -29,7 +29,7 @@ void main() {
     //
     // List All Agents Linked to a Specific Hive
     //
-    //Future<List<AIAgentOutput>> listAgentsOfHiveV1(String hiveId) async
+    //Future<BuiltList<AIAgentOutput>> listAgentsOfHiveV1(String hiveId) async
     test('test listAgentsOfHiveV1', () async {
       // TODO
     });
@@ -38,7 +38,7 @@ void main() {
     //
     // List All Hives Linked to a Specific Agent
     //
-    //Future<List<Hive>> listHivesOfAgentV1(String agentId) async
+    //Future<BuiltList<Hive>> listHivesOfAgentV1(String agentId) async
     test('test listHivesOfAgentV1', () async {
       // TODO
     });

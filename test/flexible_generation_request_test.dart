@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for FlexibleGenerationRequest
 void main() {
-  final FlexibleGenerationRequest? instance = /* FlexibleGenerationRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = FlexibleGenerationRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(FlexibleGenerationRequest, () {
     // Name for the generated evaluator
@@ -18,7 +18,7 @@ void main() {
       // TODO
     });
 
-    // List<String> fileIds
+    // BuiltList<String> fileIds
     test('to test the property `fileIds`', () async {
       // TODO
     });

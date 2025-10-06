@@ -20,7 +20,7 @@ void main() {
     //
     // Get resellers customer credits
     //
-    //Future<List<Credit>> getResellerCustomerCreditsV1(String customerOrgId) async
+    //Future<BuiltList<Credit>> getResellerCustomerCreditsV1(String customerOrgId) async
     test('test getResellerCustomerCreditsV1', () async {
       // TODO
     });
@@ -29,7 +29,7 @@ void main() {
     //
     // Get resellers customer pricing
     //
-    //Future<List<Price>> getResellerCustomerPricingV1(String customerOrgId) async
+    //Future<BuiltList<Price>> getResellerCustomerPricingV1(String customerOrgId) async
     test('test getResellerCustomerPricingV1', () async {
       // TODO
     });

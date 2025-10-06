@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ExternalServiceProviderOutput
 void main() {
-  final ExternalServiceProviderOutput? instance = /* ExternalServiceProviderOutput(...) */ null;
-  // TODO add properties to the entity
+  final instance = ExternalServiceProviderOutputBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ExternalServiceProviderOutput, () {
     // String providerName
@@ -17,7 +17,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> providerProps
+    // BuiltMap<String, JsonObject> providerProps
     test('to test the property `providerProps`', () async {
       // TODO
     });

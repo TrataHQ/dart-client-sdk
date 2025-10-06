@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsAnalyticsMetricsResponse
 void main() {
-  final SparrModelsAnalyticsMetricsResponse? instance = /* SparrModelsAnalyticsMetricsResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsAnalyticsMetricsResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsAnalyticsMetricsResponse, () {
     // Unique identifier for the metric response. This will help co-relate the request and response
@@ -19,7 +19,7 @@ void main() {
     });
 
     // List of data points for the metric response
-    // List<SparrModelsAnalyticsMetricResponseDataPoint> datapoints
+    // BuiltList<SparrModelsAnalyticsMetricResponseDataPoint> datapoints
     test('to test the property `datapoints`', () async {
       // TODO
     });

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for VirtualProspectAIAgentLink
 void main() {
-  final VirtualProspectAIAgentLink? instance = /* VirtualProspectAIAgentLink(...) */ null;
-  // TODO add properties to the entity
+  final instance = VirtualProspectAIAgentLinkBuilder();
+  // TODO add properties to the builder and call build()
 
   group(VirtualProspectAIAgentLink, () {
     // String virtualProspectId

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Transcriber
 void main() {
-  final Transcriber? instance = /* Transcriber(...) */ null;
-  // TODO add properties to the entity
+  final instance = TranscriberBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Transcriber, () {
     // String providerName
@@ -17,7 +17,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> providerProps
+    // BuiltMap<String, JsonObject> providerProps
     test('to test the property `providerProps`', () async {
       // TODO
     });

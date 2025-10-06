@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for ConversationStartEventPayload
 void main() {
-  final ConversationStartEventPayload? instance = /* ConversationStartEventPayload(...) */ null;
-  // TODO add properties to the entity
+  final instance = ConversationStartEventPayloadBuilder();
+  // TODO add properties to the builder and call build()
 
   group(ConversationStartEventPayload, () {
     // String type
@@ -32,7 +32,7 @@ void main() {
       // TODO
     });
 
-    // Map<String, Object> callerId
+    // BuiltMap<String, JsonObject> callerId
     test('to test the property `callerId`', () async {
       // TODO
     });

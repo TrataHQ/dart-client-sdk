@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for TrackingCategory
 void main() {
-  final TrackingCategory? instance = /* TrackingCategory(...) */ null;
-  // TODO add properties to the entity
+  final instance = TrackingCategoryBuilder();
+  // TODO add properties to the builder and call build()
 
   group(TrackingCategory, () {
     // The name of the tracking category
@@ -20,7 +20,7 @@ void main() {
     });
 
     // List of keywords provided by user or generated for this tracking category
-    // List<String> keywords
+    // BuiltList<String> keywords
     test('to test the property `keywords`', () async {
       // TODO
     });

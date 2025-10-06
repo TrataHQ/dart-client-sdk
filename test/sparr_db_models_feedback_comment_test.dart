@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrDbModelsFeedbackComment
 void main() {
-  final SparrDbModelsFeedbackComment? instance = /* SparrDbModelsFeedbackComment(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrDbModelsFeedbackCommentBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrDbModelsFeedbackComment, () {
     // The ID of the feedback
@@ -13,7 +13,7 @@ void main() {
       // TODO
     });
 
-    // List<FeedbackCommentThreadOutput> comments
+    // BuiltList<FeedbackCommentThreadOutput> comments
     test('to test the property `comments`', () async {
       // TODO
     });

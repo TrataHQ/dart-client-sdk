@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SparrModelsAnalyticsMetricsRequest
 void main() {
-  final SparrModelsAnalyticsMetricsRequest? instance = /* SparrModelsAnalyticsMetricsRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = SparrModelsAnalyticsMetricsRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SparrModelsAnalyticsMetricsRequest, () {
     // Unique identifier for the metric request. This can be helped to co-relate the request and response
@@ -19,13 +19,13 @@ void main() {
     });
 
     // Start date to get metric request
-    // DateTime fromDate
+    // Date fromDate
     test('to test the property `fromDate`', () async {
       // TODO
     });
 
     // End date until get metric request
-    // DateTime toDate
+    // Date toDate
     test('to test the property `toDate`', () async {
       // TODO
     });
@@ -40,7 +40,7 @@ void main() {
       // TODO
     });
 
-    // List<MetricFilter> filter
+    // BuiltList<MetricFilter> filter
     test('to test the property `filter`', () async {
       // TODO
     });

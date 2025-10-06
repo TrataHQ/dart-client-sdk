@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for CombinedEvaluatorResponse
 void main() {
-  final CombinedEvaluatorResponse? instance = /* CombinedEvaluatorResponse(...) */ null;
-  // TODO add properties to the entity
+  final instance = CombinedEvaluatorResponseBuilder();
+  // TODO add properties to the builder and call build()
 
   group(CombinedEvaluatorResponse, () {
     // Evaluator evaluator

@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for LongestMonologue
 void main() {
-  final LongestMonologue? instance = /* LongestMonologue(...) */ null;
-  // TODO add properties to the entity
+  final instance = LongestMonologueBuilder();
+  // TODO add properties to the builder and call build()
 
   group(LongestMonologue, () {
     // String message

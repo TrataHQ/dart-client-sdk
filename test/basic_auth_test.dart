@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for BasicAuth
 void main() {
-  final BasicAuth? instance = /* BasicAuth(...) */ null;
-  // TODO add properties to the entity
+  final instance = BasicAuthBuilder();
+  // TODO add properties to the builder and call build()
 
   group(BasicAuth, () {
     // The type of authentication

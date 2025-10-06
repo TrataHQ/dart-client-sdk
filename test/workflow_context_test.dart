@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for WorkflowContext
 void main() {
-  final WorkflowContext? instance = /* WorkflowContext(...) */ null;
-  // TODO add properties to the entity
+  final instance = WorkflowContextBuilder();
+  // TODO add properties to the builder and call build()
 
   group(WorkflowContext, () {
     // The ID of the organization
@@ -26,13 +26,13 @@ void main() {
     });
 
     // The input of the step
-    // Map<String, Object> stepInput
+    // BuiltMap<String, JsonObject> stepInput
     test('to test the property `stepInput`', () async {
       // TODO
     });
 
     // The response of the step
-    // Map<String, Object> stepResponse
+    // BuiltMap<String, JsonObject> stepResponse
     test('to test the property `stepResponse`', () async {
       // TODO
     });

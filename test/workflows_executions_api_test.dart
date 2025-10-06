@@ -11,7 +11,7 @@ void main() {
     //
     // Execute a workflow. This is an Sync call. This returns the status of the workflow
     //
-    //Future<WorkflowExecution> executeWorkflowV1WorkflowsExecutionsWorkflowIdExecutePost(String workflowId, Map<String, Object> requestBody) async
+    //Future<WorkflowExecution> executeWorkflowV1WorkflowsExecutionsWorkflowIdExecutePost(String workflowId, BuiltMap<String, JsonObject> requestBody) async
     test('test executeWorkflowV1WorkflowsExecutionsWorkflowIdExecutePost', () async {
       // TODO
     });
@@ -27,7 +27,7 @@ void main() {
 
     // List Workflow Runs
     //
-    //Future<List<WorkflowExecution>> listWorkflowRunsV1WorkflowsExecutionsWorkflowIdRunsGet(String workflowId, { int skip, int limit }) async
+    //Future<BuiltList<WorkflowExecution>> listWorkflowRunsV1WorkflowsExecutionsWorkflowIdRunsGet(String workflowId, { int skip, int limit }) async
     test('test listWorkflowRunsV1WorkflowsExecutionsWorkflowIdRunsGet', () async {
       // TODO
     });
@@ -36,7 +36,7 @@ void main() {
     //
     // Trigger a workflow execution. This is an Async call. This returns a workflow id which can be queried to get the status of the workflow
     //
-    //Future<WorkflowExecution> triggerWorkflowV1WorkflowsExecutionsWorkflowIdTriggerPost(String workflowId, { Map<String, Object> requestBody }) async
+    //Future<WorkflowExecution> triggerWorkflowV1WorkflowsExecutionsWorkflowIdTriggerPost(String workflowId, { BuiltMap<String, JsonObject> requestBody }) async
     test('test triggerWorkflowV1WorkflowsExecutionsWorkflowIdTriggerPost', () async {
       // TODO
     });

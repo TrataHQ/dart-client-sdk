@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for SubscriptionInfo
 void main() {
-  final SubscriptionInfo? instance = /* SubscriptionInfo(...) */ null;
-  // TODO add properties to the entity
+  final instance = SubscriptionInfoBuilder();
+  // TODO add properties to the builder and call build()
 
   group(SubscriptionInfo, () {
     // Subscription subscription
@@ -12,7 +12,7 @@ void main() {
       // TODO
     });
 
-    // List<Credit> credits
+    // BuiltList<Credit> credits
     test('to test the property `credits`', () async {
       // TODO
     });

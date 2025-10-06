@@ -216,6 +216,7 @@ export 'package:trata_dart_client_sdk/src/model/internal_action_endpoint.dart';
 export 'package:trata_dart_client_sdk/src/model/language.dart';
 export 'package:trata_dart_client_sdk/src/model/language_accent_combo.dart';
 export 'package:trata_dart_client_sdk/src/model/live_feedback_props.dart';
+export 'package:trata_dart_client_sdk/src/model/live_kit_token_request.dart';
 export 'package:trata_dart_client_sdk/src/model/location_inner.dart';
 export 'package:trata_dart_client_sdk/src/model/longest_monologue.dart';
 export 'package:trata_dart_client_sdk/src/model/metric_data_point.dart';

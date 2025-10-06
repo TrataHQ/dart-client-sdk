@@ -3,8 +3,8 @@ import 'package:trata_dart_client_sdk/trata_dart_client_sdk.dart';
 
 // tests for Sparrv1EvaluateFeedbackRequest
 void main() {
-  final Sparrv1EvaluateFeedbackRequest? instance = /* Sparrv1EvaluateFeedbackRequest(...) */ null;
-  // TODO add properties to the entity
+  final instance = Sparrv1EvaluateFeedbackRequestBuilder();
+  // TODO add properties to the builder and call build()
 
   group(Sparrv1EvaluateFeedbackRequest, () {
     // String threadId
@@ -12,13 +12,13 @@ void main() {
       // TODO
     });
 
-    // String name
-    test('to test the property `name`', () async {
+    // String recordingUrl
+    test('to test the property `recordingUrl`', () async {
       // TODO
     });
 
-    // String recordingUrl
-    test('to test the property `recordingUrl`', () async {
+    // DateTime startTimestamp
+    test('to test the property `startTimestamp`', () async {
       // TODO
     });
 
@@ -32,6 +32,11 @@ void main() {
       // TODO
     });
 
+    // String name
+    test('to test the property `name`', () async {
+      // TODO
+    });
+
     // String contactName
     test('to test the property `contactName`', () async {
       // TODO
@@ -42,16 +47,6 @@ void main() {
       // TODO
     });
 
-    // String startTimestamp
-    test('to test the property `startTimestamp`', () async {
-      // TODO
-    });
-
-    // String endTimestamp
-    test('to test the property `endTimestamp`', () async {
-      // TODO
-    });
-
     // String feedbackId
     test('to test the property `feedbackId`', () async {
       // TODO
@@ -59,16 +54,6 @@ void main() {
 
     // String scenarioId
     test('to test the property `scenarioId`', () async {
-      // TODO
-    });
-
-    // String personaId
-    test('to test the property `personaId`', () async {
-      // TODO
-    });
-
-    // String transcript
-    test('to test the property `transcript`', () async {
       // TODO
     });
 
