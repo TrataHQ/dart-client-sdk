@@ -13,15 +13,5 @@ void main() {
       // TODO
     });
 
-    // String personId
-    test('to test the property `personId`', () async {
-      // TODO
-    });
-
-    // String scenarioId
-    test('to test the property `scenarioId`', () async {
-      // TODO
-    });
-
   });
 }
